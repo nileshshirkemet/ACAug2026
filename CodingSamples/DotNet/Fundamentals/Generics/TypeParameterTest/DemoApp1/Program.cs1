@@ -1,0 +1,38 @@
+﻿namespace DemoApp;
+
+class Program
+{ 
+    static object Select(int choice, object first, object second)
+    {
+        if((choice % 2) == 1)
+            return first;
+        return second;
+    }
+
+
+    static IComparable Select(IComparable first, IComparable second)
+    {
+        if(first.CompareTo(second) > 0)
+            return first;
+        return second;
+    }
+
+    static void Main(string[] args)
+    {
+        if(args.Length > 0 && int.TryParse(args[0], out int s))
+        {
+            string ss = (string) Select(s, "Monday", "Tuesday");
+            Console.WriteLine($"Selected string = {ss}");
+            double sd = (double) Select(s, 9.25, 8.75);
+            Console.WriteLine($"Selected double = {sd}");
+        }
+        else
+        {
+            string ss = (string) Select("Monday", "Tuesday");
+            Console.WriteLine($"Selected string = {ss}");
+            double sd = (double) Select(9.25, 8.75);
+            Console.WriteLine($"Selected double = {sd}"); 
+            //Select(4.5, "June");          
+        }
+    }
+}
