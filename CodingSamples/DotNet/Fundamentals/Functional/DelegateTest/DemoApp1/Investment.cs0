@@ -1,0 +1,22 @@
+namespace DemoApp;
+
+class Investment
+{
+    public decimal Installment { get; init; }
+
+    public int Years { get; init; }
+
+    public decimal FutureValueInIronScheme()
+    {
+        float i = Years < 5 ? 0.06f : 0.07f;
+        double j = (Math.Pow(1 + i, Years) - 1) / i;
+        return (decimal)j * Installment;
+    }
+
+    public decimal FutureValueInGoldScheme()
+    {
+        float i = 0.08f + 0.005f * (Years / 3);
+        double j = (Math.Pow(1 + i, Years) - 1) / i;
+        return (decimal)j * Installment;
+    }
+}
