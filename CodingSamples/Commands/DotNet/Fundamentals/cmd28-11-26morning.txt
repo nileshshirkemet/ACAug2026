@@ -1,0 +1,13 @@
+    1  clear
+    2  dotnet run
+    3  cd ../..
+    4  ls
+    5  mkdir EnumerableTest
+    6  cd EnumerableTest/
+    7  dotnet new console -n DemoApp -o DemoApp1
+    8  cd DemoApp1/
+    9  cp -r ../../TypeParameterTest/DemoApp2/Common/ .
+   10  cp ../../TypeParameterTest/DemoApp2/Interval.cs .
+   11  code .
+   12  dotnet run
+   13  history > ~/Course/Commands/DotNet/Fundamentals/cmd28-11-26morning.txt 

@@ -1,0 +1,16 @@
+
+ 1986  mkdir F
+ 1987  mv F/ Functional
+ 1988  cd Functional/
+ 1989  mkdir DelegateTest
+ 1990  cd DelegateTest/
+ 1991  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+ 1992  cd DemoApp1/
+ 1993  code .
+ 1994  cd Course/DotNet/Fundamentals/Functional/DelegateTest/DemoApp1/
+ 1995  code .
+ 1996  dotnet run 50000 6
+ 1997  ildasm bin/Debug/net10.0/DemoApp.dll 
+ 1998  dotnet run 50000 6
+ 1999  dotnet run
+ 2000  history > ~/Course/Commands/DotNet/Fundamentals/cmd30-11-26morning.txt
