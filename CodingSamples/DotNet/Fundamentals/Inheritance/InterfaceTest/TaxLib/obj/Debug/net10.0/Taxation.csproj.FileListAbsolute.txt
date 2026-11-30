@@ -1,0 +1,11 @@
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/bin/Debug/net10.0/Taxation.deps.json
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/bin/Debug/net10.0/Taxation.dll
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/bin/Debug/net10.0/Taxation.pdb
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.GeneratedMSBuildEditorConfig.editorconfig
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.AssemblyInfoInputs.cache
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.AssemblyInfo.cs
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.csproj.CoreCompileInputs.cache
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.dll
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/refint/Taxation.dll
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/Taxation.pdb
+/home/cdac/Course/DotNet/Fundamentals/Inheritance/InterfaceTest/TaxLib/obj/Debug/net10.0/ref/Taxation.dll
