@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Finance</RootNamespace>
+    <PackageId>MET.BankFin</PackageId> 
+    <Version>3.0.0</Version>
+  </PropertyGroup>
+
+</Project>
