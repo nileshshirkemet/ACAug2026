@@ -1,0 +1,28 @@
+    1  cd ..
+    2  mkdir Concurrency
+    3  cd Concurrency/
+    4  mkdir ThreadTest
+    5  cd ThreadTest/
+    6  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+    7  cd DemoApp1/
+    8  code .
+    9  dotnet run
+   10  cp Program.cs Program.cs0
+   11  dotnet run 3
+   12  dotnet run
+   13  dotnet run 5
+   14  cp Program.cs Program.cs1
+   15  dotnet run 5
+   16  dotnet run 9
+   17  dotnet run 6
+   18  dotnet run 8
+   19  cd ..
+   20  dotnet new console -n DemoApp -o DemoApp2
+   21  cd DemoApp2/
+   22  code .
+   23  dotnet run
+   24  cp Program.cs Program.cs0
+   25  dotnet run
+   26  cp JointAccount.cs JointAccount.cs0
+   27  dotnet run
+   28  history > ~/Course/Commands/DotNet/Fundamentals/cmd03-12-26morning.txt

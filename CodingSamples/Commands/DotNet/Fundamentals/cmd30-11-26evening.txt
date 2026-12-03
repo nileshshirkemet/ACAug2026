@@ -1,0 +1,13 @@
+    1  cd ..
+    2  cp -r DemoApp1/ DemoApp2
+    3  cd DemoApp2/
+    4  code .
+    5  dotnet run 50000 6
+    6  dotnet run
+    7  cd ..
+    8  mkdir LinqTest
+    9  cd LinqTest/
+   10  dotnet new console -n DemoApp
+   11  cd DemoApp/
+   12  code .
+   13  history > ~/Course/Commands/DotNet/Fundamentals/cmd30-11-26evening.txt

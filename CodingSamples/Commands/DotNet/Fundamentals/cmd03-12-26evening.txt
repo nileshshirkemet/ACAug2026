@@ -1,0 +1,18 @@
+    1  clear
+    2  code .
+    3  cd ../..
+    4  ls
+    5  mkdir AsyncParallelTest
+    6  cd AsyncParallelTest/
+    7  dotnet new console -n DemoApp --use-program-main
+    8  cd DemoApp/
+    9  code .
+   10  dotnet run 5
+   11  dotnet run 10
+   12  dotnet run 20
+   13  dotnet run 30
+   14  cp Program.cs Program.cs0
+   15  dotnet run 20
+   16  cp Program.cs Program.cs1
+   17  dotnet run 20
+   18  history > ~/Course/Commands/DotNet/Fundamentals/cmd03-12-26evening.txt
