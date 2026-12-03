@@ -1,0 +1,14 @@
+﻿using DemoApp;
+
+var acc = new JointAccount();
+acc.Deposit(10000);
+Console.WriteLine("Joint account opened for Jack and Jill.");
+Console.WriteLine("Opening balance: {0}", acc.Balance);
+Console.WriteLine("Jack is withdrawing 6000 from the account...");
+if(acc.Withdraw(6000) == false)
+    Console.WriteLine("Jack's withdraw operation failed!");
+Console.WriteLine("Jill is withdrawing 7000 from the account...");
+if(acc.Withdraw(7000) == false)
+    Console.WriteLine("Jill's withdraw operation failed!");
+Console.WriteLine("Closing balance: {0}", acc.Balance);
+

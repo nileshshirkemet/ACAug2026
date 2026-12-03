@@ -1,0 +1,19 @@
+﻿namespace DemoApp;
+
+class Program
+{
+    static void DoComputation(int count)
+    {
+        Console.Write("Computing...");
+        var c = new Computation();
+        var r = c.Compute(1, count);
+        Console.WriteLine("Done.");
+        Console.WriteLine("Result = {0}, computed in {1:0.000} seconds.", r, c.Time());
+    }
+
+    static void Main(string[] args)
+    {
+        int n = int.Parse(args[0]);
+        DoComputation(n);
+    }
+}

@@ -1,0 +1,28 @@
+namespace DemoApp;
+
+class JointAccount
+{
+    public int Balance { get; private set; }
+
+    public bool Withdraw(int amount)
+    {
+        bool success = false;
+        if(Balance >= amount)
+        {
+            Balance = Work(Balance, amount, -1);
+            success = true;
+        }
+        return success;
+    }
+
+    public void Deposit(int amount)
+    {
+        Balance = Work(Balance, amount, 1);
+    }
+
+    private static int Work(int bal, int amt, int op)
+    {
+        Thread.Sleep(amt / 100);
+        return bal + op * amt;
+    }
+}
