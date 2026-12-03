@@ -1,0 +1,21 @@
+    1  clear
+    2  pwd
+    3  clear
+    4  cd Concurrency/ThreadTest/demo2/
+    5  ls
+    6  code .
+    7  cd ..
+    8  mkdir AsyncParallelTest
+    9  cd AsyncParallelTest/
+   10  mkdir demo
+   11  cp ../../ThreadTest/demo1/run  .
+   12  mv run  demo/
+   13  cd demo/
+   14  ls
+   15  code .
+   16  ./run 5
+   17  ./run 10
+   18  ./run 20
+   19  ./run 30
+   20  ./run 20
+   21  history > ~/Course/Commands/Java/Fundamentals/cmd28-09-26evening.txt 

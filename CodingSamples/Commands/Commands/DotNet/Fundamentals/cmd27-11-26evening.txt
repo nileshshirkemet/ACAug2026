@@ -1,0 +1,19 @@
+    1  clear
+    2  cd Fundamentals/
+    3  ls
+    4  cd Generics/TypeParameterTest/DemoApp1/
+    5  dotnet run 87
+    6  dotnet run 98
+    7  ildasm bin/Debug/net10.0/DemoApp.dll
+    8  dotnet run
+    9  cp ../../../Inheritance/ClassTypeTest/DemoApp2/Interval.cs .
+   10  dotnet run 87
+   11  dotnet run 98
+   12  dotnet run
+   13  cd ..
+   14  dotnet new console -n DemoApp -o DemoApp2 --use-program-main
+   15  cd DemoApp2/
+   16  code .
+   17  cp ../../../Inheritance/ClassTypeTest/DemoApp2/Interval.cs .
+   18  dotnet run
+   19  history > ~/Course/Commands/DotNet/Fundamentals/cmd27-11-26evening.txt 

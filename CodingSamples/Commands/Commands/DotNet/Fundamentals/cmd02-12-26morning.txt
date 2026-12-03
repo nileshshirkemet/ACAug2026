@@ -1,0 +1,39 @@
+    1  clear
+    2  cd IntrospectionTest/
+    3  ls
+    4  cd BankFinLib/
+    5  ll bin/Release/
+    6  jar tf bin/Release/MET.BankFin.1.0.0.nupkg
+    7  cd ..
+    8  dotnet new console -n DemoApp -o DemoApp2 --use-program-main
+    9  cd DemoApp
+   10  cd DemoApp2
+   11  code .
+   12  ll ~/.nuget/packages/met*
+   13  dotnet build
+   14  ls bin/Debug/net10.0/*.dll
+   15  ll ~/.nuget/packages/met*
+   16  ll ~/.nuget/packages/met.bankfin/1.0.0/
+   17  ll ~/.nuget/packages/met.bankfin/1.0.0/lib/
+   18  ll ~/.nuget/packages/met.bankfin/1.0.0/lib/net10.0/
+   19  dotnet run 500000 Education
+   20  dotnet run 500000 Personal
+   21  dotnet run 500000 Home
+   22  dotnet run 500000 Car
+   23  cd ../BankFinLib/
+   24  code .
+   25  dotnet pack
+   26  ls bin/Release/
+   27  cd ../DemoApp2/
+   28  code .
+   29  dotnet build
+   30  dotnet run 500000 Home
+   31  dotnet run 500000 Car
+   32  dotnet run 500000 Education
+   33  ls bin/Debug/net10.0/*.dll
+   34  dotnet run 500000 Education
+   35  dotnet run 500000 Home
+   36  dotnet run 500000 Personal
+   37  dotnet run 500000 Car
+   38  dotnet run 500000 Tourism
+   39  history > ~/Course/Commands/DotNet/Fundamentals/cmd02-12-26morning.txt

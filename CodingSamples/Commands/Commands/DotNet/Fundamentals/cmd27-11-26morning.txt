@@ -1,0 +1,42 @@
+    1  clear
+    2  cd DotNet/Fundamentals/Inheritance/InterfaceTest/DemoApp2/
+    3  dotnet run Jack 60
+    4  dotnet run Jill 8
+    5  dotnet run Jim 40
+    6  dotnet run Jack 60
+    7  dotnet run Jill 8
+    8  dotnet run Jim 40
+    9  dotnet run Jack 60
+   10  dotnet run Jill 8
+   11  dotnet run Jack 60
+   12  dotnet run Jim 40
+   13  cd ../..
+   14  cd ..
+   15  mkdir Generics
+   16  cd Generics/
+   17  mkdir TypeParameterTest
+   18  cd TypeParameterTest/
+   19  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+   20  cd DemoApp1/
+   21  code .
+   22  dotnet run
+   23  dotnet run 1.2
+   24  dotnet run 87
+   25  dotnet run 98
+   26  dotnet run 87
+   27  dotnet run 98
+   28  dotnet run
+   29  dotnet run 87
+   30  dotnet run 98
+   31  dotnet run
+   32  ildasm bin/Debug/net10.0/DemoApp.dll 
+   33  dotnet build
+   34  ildasm bin/Debug/net10.0/DemoApp.dll 
+   35  dotnet build
+   36  ildasm bin/Debug/net10.0/DemoApp.dll 
+   37  dotnet bin
+   38  dotnet clear
+   39  dotnet clean
+   40  dotnet build
+   41  ildasm bin/Debug/net10.0/DemoApp.dll 
+   42  history > ~/Course/Commands/DotNet/Fundamentals/cmd27-11-26morning.txt 
