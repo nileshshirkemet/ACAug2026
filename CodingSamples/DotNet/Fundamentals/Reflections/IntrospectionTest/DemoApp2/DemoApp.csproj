@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <!--
+    Restore any package referenced by current project from
+    the specified sources in addition to nuget.org feed
+    -->
+    <RestoreAdditionalProjectSources>../BankFinLib/bin/Release</RestoreAdditionalProjectSources>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+    Copy the assembly shared by the included package from 
+    the global package folder into the output directory of
+    the current project and pass reference to this assembly
+    while compiling the current project
+    -->
+    <PackageReference Include="MET.BankFin" Version="2.1.0" />
+  </ItemGroup>
+
+</Project>

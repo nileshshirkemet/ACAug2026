@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UoSd4xltZ7E=",
+  "success": true,
+  "projectFilePath": "/home/cdac/Course/DotNet/Fundamentals/Reflection/IntrospectionTest/DemoApp2/DemoApp.csproj",
+  "expectedPackageFiles": [
+    "/home/cdac/.nuget/packages/met.bankfin/2.1.0/met.bankfin.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

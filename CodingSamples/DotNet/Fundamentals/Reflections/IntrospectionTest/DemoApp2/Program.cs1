@@ -1,0 +1,21 @@
+﻿using Finance;
+using Finance.Policies;
+
+namespace DemoApp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        decimal p = decimal.Parse(args[0]);
+        Type t = Type.GetType($"Finance.Policies.{args[1]}Loan,Finance");
+        dynamic policy = Activator.CreateInstance(t); //runtime activation
+        int m = 10;
+        for(int n = 1; n <= m; ++n)
+        {
+            float r = policy.Common(p, n); 
+            decimal emi = LoanHelper.MonthlyInstallment(p, n, r);
+            Console.WriteLine("{0, -6}{1, 16:0.00}", n, emi);
+        }
+    }
+}

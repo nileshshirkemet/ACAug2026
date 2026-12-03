@@ -1,0 +1,29 @@
+﻿using Finance;
+using Finance.Policies;
+
+namespace DemoApp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        decimal p = decimal.Parse(args[0]);
+        //compiler disables strict type-checking for a 'dynamic' type
+        //variable and instead generates a runtime-binder based
+        //call-site for binding a member to this variable
+        dynamic policy = args[1] switch //pattern matching switch statement
+        {
+            "Education" => new EducationLoan(),
+            "Personal" => new PersonalLoan(),
+            "Home" => new HomeLoan(),
+            _ => throw new ArgumentException("No such policy.")
+        };
+        int m = 10;
+        for(int n = 1; n <= m; ++n)
+        {
+            float r = policy.Common(p, n); //duck typing
+            decimal emi = LoanHelper.MonthlyInstallment(p, n, r);
+            Console.WriteLine("{0, -6}{1, 16:0.00}", n, emi);
+        }
+    }
+}

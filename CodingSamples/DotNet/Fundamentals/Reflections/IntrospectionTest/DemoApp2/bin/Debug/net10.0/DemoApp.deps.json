@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DemoApp/1.0.0": {
+        "dependencies": {
+          "MET.BankFin": "2.1.0"
+        },
+        "runtime": {
+          "DemoApp.dll": {}
+        }
+      },
+      "MET.BankFin/2.1.0": {
+        "runtime": {
+          "lib/net10.0/Finance.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DemoApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MET.BankFin/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vr0x4mR42Ism2L0bJJgPn2Ro6C1xyp57vhBBnRijOT6WzprtKBmLFWlc0g85btM7QS/cKEEqv4L8a55Me2XQpQ==",
+      "path": "met.bankfin/2.1.0",
+      "hashPath": "met.bankfin.2.1.0.nupkg.sha512"
+    }
+  }
+}

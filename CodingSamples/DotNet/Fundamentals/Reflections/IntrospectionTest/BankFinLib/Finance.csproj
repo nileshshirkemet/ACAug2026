@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <PackageId>MET.BankFin</PackageId> <!-- default: project name -->
+    <Version>2.1.0</Version><!-- default: 1.0.0 -->
+  </PropertyGroup>
+
+</Project>
