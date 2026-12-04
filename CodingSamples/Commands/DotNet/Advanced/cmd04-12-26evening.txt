@@ -1,0 +1,14 @@
+    1  cd ..
+    2  dotnet new console -n DemoApp -o DemoApp2
+    3  cd DemoApp2/
+    4  wget -qO- iitdac.met.edu/shared/native/legacy/x64/primes.tar.gz | tar x
+    5  code .
+    6  cp Program.cs useunsafe.txt
+    7  dotnet run 100 4
+    8  dotnet run 100 6
+    9  dotnet run 100 4
+   10  dotnet run 1000 3
+   11  dotnet run 100 6
+   12  dotnet run 100 4
+   13  dotnet run 100 6
+   14  history > ~/Course/Commands/DotNet/Advanced/cmd04-12-26evening.txt
