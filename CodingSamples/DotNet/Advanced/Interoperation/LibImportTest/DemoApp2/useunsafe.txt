@@ -1,0 +1,16 @@
+﻿int n = 10;
+unsafe
+{
+    double* a = stackalloc double[n];
+    double* pa = &a[n - 1];    
+    *pa = 3;
+    double[] b = new double[n];
+    fixed(double* pb = &b[n - 1])
+    {
+        *pb = 3;
+    }
+
+
+}
+
+
