@@ -1,0 +1,35 @@
+    1  clear
+    2  cd ..
+    3  cd ../..
+    4  ls
+    5  mkdir ServerTest
+    6  cd ServerTest/
+    7  dotnet new console -n DemoApp -o DemoApp1
+    8  cd DemoApp1/
+    9  vi catalog.txt
+   10  code .
+   11  dotnet run
+   12  cd ../..
+   13  ls
+   14  mkdir Communication
+   15  mv ServerTest/ Communication/
+   16  cd Communication/ServerTest/DemoApp1/
+   17  dotnet run
+   18  code .
+   19  dotnet run
+   20  cp Program.cs Program.cs0
+   21  dotnet run
+   22  cd ../..
+   23  mkdir ClientTest
+   24  cd ClientTest/
+   25  dotnet new console -n DemoApp -o DemoApp1
+   26  cd DemoApp1/
+   27  code .
+   28  dotnet run chair localhost
+   29  dotnet run desk localhost
+   30  dotnet run board localhost
+   31  dotnet run desk localhost
+   32  dotnet run board localhost
+   33  dotnet run desk localhost
+   34  dotnet run board localhost
+   35  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-I.txt
