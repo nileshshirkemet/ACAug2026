@@ -1,0 +1,15 @@
+    1  clear
+    2  curl iitdac.met.edu/shop/xbox
+    3  curl iitdac.met.edu/shop/sdcard
+    4  curl -H "Accept: application/xml" iitdac.met.edu/shop/sdcard
+    5  curl -H "Accept: application/xml" iitdac.met.edu/shop/xbox
+    6  cd ClientTest/DemoApp2/
+    7  code .
+    8  dotnet run
+    9  curl -H "Accept: application/xml" iitdac.met.edu/shop/sdcard
+   10  curl -H "Accept: application/xml" iitdac.met.edu/shop/pc
+   11  dotnet run localhost
+   12  dotnet run
+   13  curl -H "Accept: application/xml" iitdac.met.edu/shop/sdcard
+   14  curl -H "Accept: text/plain" iitdac.met.edu/shop/sdcard
+   15  history > ~/Course/Commands/DotNet/Advanced/cmd09-12-26evening.txt

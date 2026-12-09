@@ -1,0 +1,1000 @@
+  997  ls
+  998  cd Foundations/
+  999  ls
+ 1000  cd Classes/
+ 1001  ls
+ 1002  vi banners1.h
+ 1003  vi classtest1.cpp
+ 1004  clear
+ 1005  pwd
+ 1006  ls
+ 1007  vi banner2.h
+ 1008  vi classtest1.cpp
+ 1009  vi classtest2.cpp
+ 1010  vi banners2.h 
+ 1011  ls
+ 1012  cd Nilesh/
+ 1013  ls
+ 1014  cd Course
+ 1015  ls
+ 1016  cd Foundations/
+ 1017  ls
+ 1018  cd Classes/
+ 1019  ls
+ 1020  vi banner1.h
+ 1021  vi banners1.h
+ 1022  exit
+ 1023  ll
+ 1024  code interval2.h operovldtest.cpp 
+ 1025  c++ -o program operovldtest.cpp 
+ 1026  ./program 
+ 1027  c++ -o program operovldtest.cpp 
+ 1028  ./program 
+ 1029  cd ..
+ 1030  mkdir Inheritance
+ 1031  cd Inheritance/
+ 1032  code boxes.h
+ 1033  code derivedclasstest.cpp
+ 1034  c++ -o program derivedclasstest.cpp 
+ 1035  ./program 
+ 1036  c++ -o program derivedclasstest.cpp 
+ 1037  ./program 
+ 1038  history > ~/Course/Commands/Foundations/cmd13-09-26morning.txt 
+ 1039  vi ~/Course/Commands/Foundations/cmd13-09-26morning.txt 
+ 1040  cp -r ~/Course/Commands/ /mnt/d/ACAug2026/CodingSamples/
+ 1041  cp -r ~/Course/Foundations/ /mnt/d/ACAug2026/CodingSamples/
+ 1042  exit
+ 1043  cat Course/Foundations/Inheritance/derivedclasstest.cpp 
+ 1044  exit
+ 1045  exit
+ 1046  exit
+ 1047  c++ --version
+ 1048  exit
+ 1049  ls
+ 1050  cd Nilesh/
+ 1051  ls
+ 1052  cd Course/
+ 1053  ls
+ 1054  cd Foundations/
+ 1055  ls
+ 1056  cd Classes/
+ 1057  ls
+ 1058  vi classtest1.cpp
+ 1059  vi objreftest.cpp 
+ 1060  pwd
+ 1061  clear
+ 1062  c++ objreftest.cpp
+ 1063  ./a.out
+ 1064  vi objreftest.cpp 
+ 1065  c++ objreftest.cpp
+ 1066  ./aout
+ 1067  ./a.out
+ 1068  clear
+ 1069  vi objreftest.cpp 
+ 1070  c++ objreftest.cpp
+ 1071  ./a.out
+ 1072  vi objreftest.cpp 
+ 1073  exit
+ 1074  ls
+ 1075  cd Nilesh/Course/Foundations/Classes/
+ 1076  ls
+ 1077  vi classtest2.cpp
+ 1078  pwd
+ 1079  c++ --version
+ 1080  exit
+ 1081  pwd
+ 1082  exit
+ 1083  cd Test
+ 1084  ls
+ 1085  cp ~/Course/Foundations/Templates/genalgotest.cpp .
+ 1086  code genalgotest.cpp 
+ 1087  c++ genalgotest.cpp 
+ 1088  ./a.out 
+ 1089  c++ genalgotest.cpp 
+ 1090  ./a.out 
+ 1091  c++ genalgotest.cpp 
+ 1092  ./a.out 
+ 1093  code lambdaexprtest.cpp
+ 1094  c++ lambdaexprtest.cpp 
+ 1095  c++ -std=c++20 lambdaexprtest.cpp 
+ 1096  ./a.out 
+ 1097  c++ -std=c++20 lambdaexprtest.cpp 
+ 1098  ./a.out 
+ 1099  c++ -std=c++20 lambdaexprtest.cpp 
+ 1100  ./a.out 
+ 1101  c++ -std=c++20 lambdaexprtest.cpp 
+ 1102  ./a.out 
+ 1103  history -c & exit
+ 1104  cd Test
+ 1105  cp ~/Course/Foundations/Templates/genalgotest.cpp .
+ 1106  code genalgotest.cpp 
+ 1107  c++ genalgotest.cpp
+ 1108  ./a.out 
+ 1109  c++ genalgotest.cpp
+ 1110  ./a.out 
+ 1111  c++ genalgotest.cpp
+ 1112  ./a.out 
+ 1113  c++ genalgotest.cpp
+ 1114  ./a.out 
+ 1115  c++ genalgotest.cpp
+ 1116  ./a.out 
+ 1117  c++ genalgotest.cpp
+ 1118  ./a.out 
+ 1119  c++ genalgotest.cpp
+ 1120  ./a.out 
+ 1121  c++ genalgotest.cpp
+ 1122  ./a.out 
+ 1123  history -c & exit
+ 1124  cat Course/Foundations/Templates/genalgotest.cpp 
+ 1125  exit
+ 1126  cd Course/Foundations/Templates/
+ 1127  vi classtmplttest1.cpp
+ 1128  history -c & exit
+ 1129  ls
+ 1130  pwd
+ 1131  clear
+ 1132  ls
+ 1133  cd Nilesh/
+ 1134  ls
+ 1135  cd Course/Foundations/Inheritance/
+ 1136  ls
+ 1137  vi boxes_0.h 
+ 1138  mkdir PrimitiveTypeTest
+ 1139  cd PrimitiveTypeTest/
+ 1140  mkdir demo
+ 1141  cd demo/
+ 1142  code .
+ 1143  javac Program.java 
+ 1144  ls
+ 1145  java Program 
+ 1146  javac Investment.java 
+ 1147  javac Program.java 
+ 1148  java Program 
+ 1149  javac Program.java 
+ 1150  java Program 25000 6
+ 1151  java Program 25000 9
+ 1152  java Program 200000 5
+ 1153  java Program  5OOOO 10
+ 1154  cd ..
+ 1155  cp -r PrimitiveTypeTest/ UserDefTypeTest
+ 1156  cd UserDefTypeTest/
+ 1157  cd demo/
+ 1158  cd ..
+ 1159  mv demo/ demo1
+ 1160  cd demo1/
+ 1161  ls
+ 1162  rm *.class
+ 1163  ls
+ 1164  code .
+ 1165  ls
+ 1166  javac -d classes Program.java 
+ 1167  ls
+ 1168  ls classes/
+ 1169  java Program 25000 6
+ 1170  java -cp classes Program 25000 6
+ 1171  vi run
+ 1172  bash run 25000 6
+ 1173  chmod +x run 
+ 1174  ./run 25000 6
+ 1175  ./run 200000 5
+ 1176  ls
+ 1177  cd Nilesh/Course/Foundations/
+ 1178  ls
+ 1179  cd Inheritance/
+ 1180  ls
+ 1181  vi boxes.h
+ 1182  cd ..
+ 1183  ls
+ 1184  cd Classes/
+ 1185  ls
+ 1186  vi interval
+ 1187  vi interval1.h
+ 1188  clear
+ 1189  exit
+ 1190  exit
+ 1191  cd Nilesh/
+ 1192  cd Course/Foundations/Inheritance/
+ 1193  ls
+ 1194  vi rttitest2.cpp
+ 1195  cd ..
+ 1196  ls
+ 1197  pwd
+ 1198  cd ..
+ 1199  ls
+ 1200  cd ..
+ 1201  ls
+ 1202  cd Course/
+ 1203  ls
+ 1204  cd Java
+ 1205  ls
+ 1206  cd Fundamentals/
+ 1207  ls
+ 1208  cd Basic
+ 1209  cd Basics
+ 1210  clear
+ 1211  ls
+ 1212  cd UserDefTypeTest/
+ 1213  ls
+ 1214  cd demo1
+ 1215  ls'
+ 1216  ls
+ 1217  vi run
+ 1218  clear
+ 1219  cd ..
+ 1220  ls
+ 1221  cd ..
+ 1222  ls
+ 1223  cd Inheritance/
+ 1224  ls
+ 1225  cd SubclassTest/
+ 1226  ls
+ 1227  cd demo1
+ 1228  clear
+ 1229  ls
+ 1230  cd payroll/
+ 1231  ls
+ 1232  vi Employee.java 
+ 1233  vi SalesPerson.java 
+ 1234  ls
+ 1235  cd ..
+ 1236  ls
+ 1237  vi run
+ 1238  ls classes
+ 1239  ls classes/payroll
+ 1240  vi run
+ 1241  ls
+ 1242  cd Nilesh/Course/Foundations/Inheritance/
+ 1243  ls
+ 1244  vi boards2.h
+ 1245  cd Nilesh/Course/Foundations/Inheritance/
+ 1246  ls
+ 1247  vi rttitest1.cpp
+ 1248  vi rttitest2.cpp
+ 1249  vi adttest.cpp 
+ 1250  ls
+ 1251  cd Nilesh/
+ 1252  ls
+ 1253  cd Course
+ 1254  ls
+ 1255  cd Foundations/
+ 1256  ls
+ 1257  cd Inheritance/
+ 1258  ls
+ 1259  clear
+ 1260  ls
+ 1261  vi boards1.cpp
+ 1262  javac Program.java 
+ 1263  java Program 
+ 1264  javac Program.java
+ 1265  java Program 
+ 1266  ls Course/Java/Fundamentals/
+ 1267  ls Course/Java
+ 1268  ls Course/Java/Fundamentals/
+ 1269  ls Course/Java/Fundamentals/Basics/
+ 1270  exit
+ 1271  ls
+ 1272  cd Nilesh
+ 1273  ls
+ 1274  cd Course
+ 1275  ls
+ 1276  cd Java
+ 1277  ls
+ 1278  cd Fundamentals/
+ 1279  ls
+ 1280  cd Basic/
+ 1281  cd Basics
+ 1282  ls
+ 1283  cd ..
+ 1284  ls
+ 1285  cd Java
+ 1286  ls
+ 1287  cd Fundamentals/
+ 1288  ls
+ 1289  cd Basics
+ 1290  ls
+ 1291  cd ..
+ 1292  cd Course
+ 1293  ls
+ 1294  cd Java
+ 1295  ls
+ 1296  cd Fundamentals/
+ 1297  ls
+ 1298  cd Inheritance/
+ 1299  ls
+ 1300  cd SubclassTest/
+ 1301  ls
+ 1302  cd demo1
+ 1303  ls
+ 1304  cd ..
+ 1305  ls
+ 1306  cd InterfaceTest/
+ 1307  ls
+ 1308  cd ..
+ 1309  ls
+ 1310  cd ..
+ 1311  cd ~/Nilesh/
+ 1312  pwd
+ 1313  ls
+ 1314  cd Course
+ 1315  ls
+ 1316  cd Java
+ 1317  ls
+ 1318  cd Fundamentals/Basics/
+ 1319  ls
+ 1320  cd ..
+ 1321  ls
+ 1322  cd Java/
+ 1323  ls
+ 1324  cd Fundamentals/Basics/
+ 1325  ls
+ 1326  cd ..
+ 1327  cp -r /mnt/d/ACAug2026/CodingSamples/Commands/ .
+ 1328  cp -r /mnt/d/ACAug2026/CodingSamples/Java/ .
+ 1329  ls
+ 1330  cd Java
+ 1331  ls
+ 1332  cd Fundamentals/Basics/
+ 1333  ls
+ 1334  cd ...
+ 1335  clear
+ 1336  cp -r /mnt/d/ACAug2026/CodingSamples/Java/Fundamentals/Basics/ .
+ 1337  ls
+ 1338  cd Inheritance/
+ 1339  ls
+ 1340  cd HospitalApp/
+ 1341  code .
+ 1342  ls
+ 1343  javac -d classes *.java
+ 1344  vi Patient.java 
+ 1345  clear
+ 1346  ls
+ 1347  javac Patient.java
+ 1348  ls
+ 1349  rm -r classes
+ 1350  rm Patient.class
+ 1351  ls
+ 1352  rm Program.class
+ 1353  ls
+ 1354  vi Program.java 
+ 1355  javac -d . Patient.java
+ 1356  ls
+ 1357  javac Program.java 
+ 1358  ls
+ 1359  rm -r Hospital/
+ 1360  clear
+ 1361  javac -d classes Patient.java
+ 1362  ls
+ 1363  ls classes/Hospital/
+ 1364  clear
+ 1365  java Program
+ 1366  java -cp classes Program
+ 1367  java -cp classes:. Program
+ 1368  vi Program.java 
+ 1369  clear\
+ 1370  clear
+ 1371  java -cp classes:. Program
+ 1372  javac Program.java
+ 1373  javac -cp classes Program.java
+ 1374  clear
+ 1375  java -cp classes:. Program
+ 1376  cd ..
+ 1377  ls
+ 1378  cd ~
+ 1379  ls
+ 1380  cd Course/
+ 1381  ls
+ 1382  pwd
+ 1383  cd ..
+ 1384  cd Nilesh/
+ 1385  ls
+ 1386  cd Java/
+ 1387  ls
+ 1388  cd Fundamentals/
+ 1389  ls
+ 1390  cd Inheritance/
+ 1391  ls
+ 1392  cd HospitalApp/
+ 1393  ls
+ 1394  clear
+ 1395  ls
+ 1396  rm -r classes
+ 1397  ls
+ 1398  rm Program.
+ 1399  rm Program.class
+ 1400  ls
+ 1401  javac -d classes Patient
+ 1402  javac -d classes Patient.java
+ 1403  ls classes/
+ 1404  javac -cp classes Program.java
+ 1405  ls
+ 1406  java -cp classes:. Program
+ 1407  exit
+ 1408  ls
+ 1409  cd Nilesh
+ 1410  ls
+ 1411  cd Java
+ 1412  ls
+ 1413  cd Fundamentals/Inheritance/
+ 1414  ls
+ 1415  cp -r HospitalApp/ /mnt/d/ACAug2026/CodingSamples/
+ 1416  exit
+ 1417  cd Course/Java/Fundamentals/Generic/TypeParameterTest/demo1/
+ 1418  javap -p -c classes/Program.class 
+ 1419  history -c & exit
+ 1420  pwd
+ 1421  cd TypeParameterTest/demo1/
+ 1422  code .
+ 1423  cd ..
+ 1424  mkdir demo2
+ 1425  cd demo2/
+ 1426  cp ../demo1/Interval.java 
+ 1427  cp ../demo1/Interval.java .
+ 1428  cp ../demo1/run .
+ 1429  code .
+ 1430  javac -d classes SimpleStack.java 
+ 1431  ls classes/
+ 1432  ./run 
+ 1433  rm -r .m2/repository/course/
+ 1434  exit
+ 1435  exit
+ 1436  clear
+ 1437  mkdir Concurrency
+ 1438  cd Concurrency/
+ 1439  mkdir ThreadTest
+ 1440  cd ThreadTest/
+ 1441  mkdir demo1
+ 1442  cd demo1/
+ 1443  code .
+ 1444  cp ../../../Inheritance/SubclassTest/demo1/run .
+ 1445  cat run
+ 1446  ./run 
+ 1447  ./run 3
+ 1448  ./run
+ 1449  ./run 3
+ 1450  ./run
+ 1451  ./run 6
+ 1452  ./run
+ 1453  ./run 6
+ 1454  ./run 8
+ 1455  clear
+ 1456  pwd
+ 1457  clear
+ 1458  cd Concurrency/ThreadTest/demo2/
+ 1459  ls
+ 1460  code .
+ 1461  cd ..
+ 1462  mkdir AsyncParallelTest
+ 1463  cd AsyncParallelTest/
+ 1464  mkdir demo
+ 1465  cp ../../ThreadTest/demo1/run  .
+ 1466  mv run  demo/
+ 1467  cd demo/
+ 1468  ls
+ 1469  code .
+ 1470  ./run 5
+ 1471  ./run 10
+ 1472  ./run 20
+ 1473  ./run 30
+ 1474  ./run 20
+ 1475  history > ~/Course/Commands/Java/Fundamentals/cmd28-09-26evening.txt 
+ 1476  vi ~/Course/Commands/Java/Fundamentals/cmd28-09-26evening.txt 
+ 1477  cp -r ~/Course/Commands/Java/Fundamentals/ /mnt/d/ACAug2026/CodingSamples/Commands/Java/
+ 1478  cp -r ~/Course/Java/ /mnt/d/ACAug2026/CodingSamples/
+ 1479  cd ../../../
+ 1480  ls
+ 1481  cd -
+ 1482  cd ../../../../../
+ 1483  ls
+ 1484  ls Fundamentals/
+ 1485  cd ..
+ 1486  ls
+ 1487  cd ..
+ 1488  pwd
+ 1489  vi .bashrc 
+ 1490  ls
+ 1491  cd Course/Java/Fundamentals/Concurrency/ThreadTest/AsyncParallelTest/demo/
+ 1492  ls
+ 1493  code .
+ 1494  la
+ 1495  cd ..
+ 1496  ls
+ 1497  cd ..
+ 1498  ls
+ 1499  code .
+ 1500  clear
+ 1501  ls
+ 1502  clear
+ 1503  ls
+ 1504  cd demo1
+ 1505  ls
+ 1506  code .
+ 1507  ls
+ 1508  cd ..
+ 1509  ls
+ 1510  cd demo2
+ 1511  code .
+ 1512  clear
+ 1513  ls
+ 1514  vi run
+ 1515  ./run
+ 1516  vi run
+ 1517  exit
+ 1518  ls
+ 1519  clear
+ 1520  cd Course
+ 1521  ls
+ 1522  cd Java
+ 1523  ls
+ 1524  cd Fundamentals/
+ 1525  ls
+ 1526  cd Concurrency/
+ 1527  ls
+ 1528  cd ThreadTest/
+ 1529  ls
+ 1530  clear
+ 1531  code .
+ 1532  exit
+ 1533  cd /mnt/d
+ 1534  ls
+ 1535  ll
+ 1536  ll BankingTest.cpp 
+ 1537  vi BankingTest.cpp 
+ 1538  ls
+ 1539  ll
+ 1540  ls Backup/
+ 1541  cd Backup/Course-Feb2026/DotNet/Fundamentals/Basics/
+ 1542  ls
+ 1543  cd ..
+ 1544  ls
+ 1545  cd /mnt/d
+ 1546  ls
+ 1547  cd OLDACFeb2026/
+ 1548  ls
+ 1549  cd DotNet/Fundamentals/Basics/
+ 1550  ls
+ 1551  zip -r missing.zip BuiltInTypesTest/ StructTypeTest/
+ 1552  rm -r BuiltInTypesTest/DemoApp/obj/
+ 1553  rm -r StructTypeTest/DemoApp1/bin/
+ 1554  rm -r StructTypeTest/DemoApp1/obj/
+ 1555  ls
+ 1556  rm missing.zip 
+ 1557  zip -r missing.zip BuiltInTypesTest/ StructTypeTest/
+ 1558  scp missing.zip  dacfaculty@iitdac.met.edu:TEMP/
+ 1559  scp missing.zip  daciit@iitdac.met.edu:TEMP/
+ 1560  exit
+ 1561  ls
+ 1562  cd Course
+ 1563  ls
+ 1564  cd Java
+ 1565  ls
+ 1566  cd Fundamentals/
+ 1567  ls
+ 1568  cd Concurrency/
+ 1569  ls
+ 1570  cd ThreadTest/
+ 1571  ls
+ 1572  cd AsyncParallelTest/
+ 1573  ls
+ 1574  code .
+ 1575  ls
+ 1576  cd ..
+ 1577  clear
+ 1578  javap java.lang.Object
+ 1579  java.lang.Iterable
+ 1580  javap java.lang.Iterable
+ 1581  javap java.util.Iterator
+ 1582  cd  ..
+ 1583  ls
+ 1584  cd ..
+ 1585  ls
+ 1586  cd Generic
+ 1587  ls
+ 1588  cd IterableTest/
+ 1589  ls
+ 1590  clear
+ 1591  code .
+ 1592  javap java.lang.Iterable
+ 1593  cd ..
+ 1594  ls
+ 1595  cd ..
+ 1596  ls 
+ 1597  cd Inheritance/
+ 1598  ls
+ 1599  cd
+ 1600  cd  Course/Java/
+ 1601  ls
+ 1602  cd Fundamentals/Generic/
+ 1603  ls
+ 1604  cd TypeParameterTest/
+ 1605  ls
+ 1606  cd demo1
+ 1607  ls
+ 1608  cd ..
+ 1609  code .
+ 1610  exit
+ 1611  dotnet --version
+ 1612  exit
+ 1613  dotnet --list-runtimes
+ 1614  exit
+ 1615  ls
+ 1616  cd Nilesh
+ 1617  ls
+ 1618  cd Course
+ 1619  ls
+ 1620  cd Foundations/
+ 1621  ls
+ 1622  cd Inheritance
+ 1623  ls
+ 1624  cd ..
+ 1625  ls
+ 1626  cd ..
+ 1627  ls
+ 1628  cd Java
+ 1629  ls
+ 1630  cd Fundamentals/
+ 1631  ls
+ 1632  cd ..
+ 1633  ls
+ 1634  cd Course
+ 1635  ls
+ 1636  cd Java
+ 1637  ls
+ 1638  cd Fundamentals/
+ 1639  ls
+ 1640  cd Generic
+ 1641  ls
+ 1642  cd TypeParameterTest/
+ 1643  ls
+ 1644  code .
+ 1645  cd ..
+ 1646  ls
+ 1647  cd IterableTest/
+ 1648  ls
+ 1649  code .
+ 1650  cd ..
+ 1651  ls
+ 1652  cd TypeParameterTest/
+ 1653  ls
+ 1654  code .
+ 1655  exit
+ 1656  ls
+ 1657  cd Course
+ 1658  ls
+ 1659  cd Java
+ 1660  ls
+ 1661  cd Fundamentals/
+ 1662  ls
+ 1663  cd Reflection/
+ 1664  ls
+ 1665  cd IntrospectionTest/
+ 1666  ls
+ 1667  code .
+ 1668  ls
+ 1669  cd Nilesh
+ 1670  ls
+ 1671  mkdir c++tojava
+ 1672  cd c++tojava
+ 1673  ls
+ 1674  code .
+ 1675  javac -d classes Boxes/*.java
+ 1676  ls
+ 1677  javac -d classes Boxes/*.java 
+ 1678  clear
+ 1679  javac Program.java 
+ 1680  ls
+ 1681  java Program
+ 1682  clear
+ 1683  rm Program.class
+ 1684  javac -d classes Boxes/*.java  Program.java
+ 1685  java Program
+ 1686  java -cp classes/* Program
+ 1687  java -cp classes Program
+ 1688  wget -O .editorconfig iitdac.met.edu/shared/dotnet/cs.editorconfig
+ 1689  cat .editorconfig 
+ 1690  exit
+ 1691  vi ~/.editorconfig 
+ 1692  exit
+ 1693  cd 
+ 1694  ls
+ 1695  cd Nilesh/c++tojava/
+ 1696  ls
+ 1697  cd ../dbptrtest/
+ 1698  ls
+ 1699  vi EMS.c 
+ 1700  vi doublepointertest.c 
+ 1701  exit
+ 1702  cd Course/Java/Fundamentals/Concurrency/
+ 1703  ls
+ 1704  mv ThreadTest/AsyncParallelTest/ .
+ 1705  ls
+ 1706  cd /mnt/d
+ 1707  ls
+ 1708  cd ACAug2026/CodingSamples/Java/Fundamentals/Concurrency/
+ 1709  ls
+ 1710  mv ThreadTest/AsyncParallelTest/ .
+ 1711  exit
+ 1712  ls
+ 1713  cd Nilesh
+ 1714  ls
+ 1715  cp -r /mnt/d/mivitest.cpp  .
+ 1716  ls
+ 1717  vi mivitest.cpp 
+ 1718  cp mivitest.cpp mivitest_1.cpp
+ 1719  vi mivitest_1.cpp
+ 1720  c++ mivitest.cpp 
+ 1721  clear
+ 1722  ./a.out
+ 1723  vi mivitest_1.cpp
+ 1724  c++ mivitest.cpp 
+ 1725  ./a.out
+ 1726  vi mivitest_1.cpp
+ 1727  c++ mivitest_1.cpp
+ 1728  vi mivitest_1.cpp
+ 1729  c++ mivitest_1.cpp
+ 1730  ./a.out
+ 1731  clear
+ 1732  vi mivitest_1.cpp
+ 1733  c++ mivitest_1.cpp
+ 1734  vi mivitest_1.cpp
+ 1735  clear
+ 1736  c++ mivitest_1.cpp 
+ 1737  ./a.out
+ 1738  vi mivitest_1.cpp
+ 1739  c++ mivitest_1.cpp 
+ 1740  vi mivitest_1.cpp
+ 1741  c++ mivitest_1.cpp 
+ 1742  clear
+ 1743  ./a.out
+ 1744  c++ mivitest_1.cpp 
+ 1745  vi mivitest_1.cpp
+ 1746  c++ mivitest_1.cpp 
+ 1747  ./a.out
+ 1748  clear
+ 1749  vi ExceptionTest.cpp
+ 1750  c++ ExceptionTest.cpp
+ 1751  vi ExceptionTest.cpp
+ 1752  c++ ExceptionTest.cpp
+ 1753  clear
+ 1754  c++ ExceptionTest.cpp
+ 1755  vi ExceptionTest.cpp
+ 1756  c++ ExceptionTest.cpp
+ 1757  clear
+ 1758  ./a.out
+ 1759  vi ExceptionTest.cpp
+ 1760  vi mivitest.cpp
+ 1761  vi mivitest_1.cpp
+ 1762  rm .dotnet/tools/dotnet-*
+ 1763  exit
+ 1764  ls
+ 1765  exit
+ 1766  ls
+ 1767  ssh dacfaculty@iitdac.met.edu
+ 1768  ssh daciit@iitdac.met.edu
+ 1769  ls
+ 1770  cp -r /mnt/d/Database .
+ 1771  ls
+ 1772  cd Database/
+ 1773  ls
+ 1774  cd JDBC
+ 1775  ls
+ 1776  cd SQLExecTest/
+ 1777  cd ..
+ 1778  code .
+ 1779  ls
+ 1780  cd SQLExecTest/
+ 1781  ls
+ 1782  cd demo
+ 1783  cd demo1
+ 1784  ls
+ 1785  ./run
+ 1786  ssh iitdac.met.edu
+ 1787  ssh daciit@iitdac.met.edu
+ 1788  clear
+ 1789  ssh daciit@iitdac.met.edu
+ 1790  dotnet --version
+ 1791  vi .bashrc
+ 1792  exit
+ 1793  cd Test
+ 1794  ls
+ 1795  dotnet new console -n HelloApp
+ 1796  cd HelloApp/
+ 1797  code .
+ 1798  dotnet --version
+ 1799  code .
+ 1800  cd ~/Course/
+ 1801  ls
+ 1802  cd Java/Fundamentals/Basics/UserDefTypeTest/demo1/
+ 1803  code .
+ 1804  exit
+ 1805  wget -O- iitdac.met.edu/shared/shared.tar.gz | tar x
+ 1806  ls shared/
+ 1807  ls /mnt/d/
+ 1808  mkdir /mnt/d/iitdac-met-edu
+ 1809  mv shared/ /mnt/d/iitdac-met-edu/
+ 1810  exit
+ 1811  ilasm
+ 1812  cd Test
+ 1813  ls
+ 1814  wget iitdac.met.edu/shared/dotnet/
+ 1815  bash iltools.sh 
+ 1816  ilasm
+ 1817  rm -r ~/.dotnet/tools/il*
+ 1818  ilasm
+ 1819  exit
+ 1820  ping iitdac.met.edu
+ 1821  ls /mnt/d/iitdac-met-edu/shared/dotnet/*.txt
+ 1822  exit
+ 1823  ping iitdac.met.edu
+ 1824  exit
+ 1825  exit
+ 1826  clear
+ 1827  ls
+ 1828  cd ..
+ 1829  clear
+ 1830  ls
+ 1831  clear
+ 1832  cd Fundamentals/
+ 1833  ls
+ 1834  cd ~/Course/DotNet/Fundamentals/Basics/
+ 1835  ls
+ 1836  mkdir PrimitiveTypeTest
+ 1837  cd PrimitiveTypeTest/
+ 1838  mkdir DemoApp
+ 1839  cd DemoApp/
+ 1840  ls
+ 1841  vi Program.cs
+ 1842  vi DemoApp.csproj
+ 1843  dotnet build
+ 1844  vi Program.cs
+ 1845  dotnet build
+ 1846  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1847  ./deploy/Release/net10.0/DemoApp 
+ 1848  ls deploy/Release/net10.0/
+ 1849  vi Program.cs
+ 1850  vi DemoApp.csproj
+ 1851  vi Program.cs
+ 1852  dotnet build
+ 1853  vi DemoApp.csproj
+ 1854  dotnet build
+ 1855  ls deploy/Release/net10.0/
+ 1856  vi DemoApp.csproj
+ 1857  code .
+ 1858  dotnet build
+ 1859  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1860  dotnet build
+ 1861  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1862  dotnet build
+ 1863  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1864  dotnet build
+ 1865  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1866  vi Course/DotNet/Fundamentals/Inheritance/ClassTypeTest/DemoApp2/Program.cs 
+ 1867  ttt Course/DotNet/Fundamentals/Inheritance/ClassTypeTest/DemoApp2/Program.cs 
+ 1868  exit
+ 1869  cd Test/
+ 1870  cd ../Tem
+ 1871  cd .. 
+ 1872  cd Test
+ 1873  ls
+ 1874  curl -sSfL https://raw.githubusercontent.com/eugenioenko/ttt/main/install.sh | sh
+ 1875  ttt
+ 1876  rm ~/.local/bin/ttt 
+ 1877  exit
+ 1878  exit
+ 1879  ls
+ 1880  vi Course/Java/Fundamentals/Functional/StreamTest/demo/shopping/Shop.java 
+ 1881  exit
+ 1882  clear
+ 1883  ls
+ 1884  mkdir F
+ 1885  mv F/ Functional
+ 1886  cd Functional/
+ 1887  mkdir DelegateTest
+ 1888  cd DelegateTest/
+ 1889  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+ 1890  cd DemoApp1/
+ 1891  code .
+ 1892  rm -r ~/.nuget/packages/met.bank.financing/
+ 1893  exit
+ 1894  cat Course/DotNet/Fundamentals/Inheritance/InterfaceTest/DemoApp2/DemoApp.csproj 
+ 1895  cat Course/DotNet/Fundamentals/Inheritance/InterfaceTest/DemoApp1/DemoApp.csproj 
+ 1896  exit
+ 1897  sh testdeletecommands.sh 
+ 1898  vi testdeletecommands.sh 
+ 1899  sh testdeletecommands.sh 
+ 1900  vi testdeletecommands.sh 
+ 1901  sh testdeletecommands.sh 
+ 1902  exit
+ 1903  ls /mnt/
+ 1904  ls /mnt/wsl/resolv.conf 
+ 1905  exit
+ 1906  cd Test
+ 1907  ls
+ 1908  rm -r *
+ 1909  ls
+ 1910  cp ../Course/Foundations/Basics/dijkstra.o .
+ 1911  ld -shared dijkstra.o -o libdijkstra.so
+ 1912  vi dynlinktest.py
+ 1913  ttt dynlinktest.py
+ 1914  python3 dynlinktest.py 
+ 1915  exit
+ 1916  exit
+ 1917  nc localhost 4030
+ 1918  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-II.txt
+ 1919  vi ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-II.txt
+ 1920  cd Course/DotNet/Advanced/Communication/ServerTest/DemoApp1/
+ 1921  ls
+ 1922  dotnet run
+ 1923  netstat -pnlt
+ 1924  nc localhost 4030
+ 1925  nc 192.168.1.90 4030
+ 1926  nc 127.0.0.1 4030
+ 1927  nc 192.168.1.91 4030
+ 1928  nc 192.168.1.90 4031
+ 1929  nc localhost 4030
+ 1930  ./bin/Debug/net10.0/DemoApp 
+ 1931  vi catalog.txt 
+ 1932  ./bin/Debug/net10.0/DemoApp 
+ 1933  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-III.txt
+ 1934  cp -r ~/Course/Commands/DotNet/Advanced/ /mnt/d/DAC0826/Course/Commands/DotNet/
+ 1935  cp -r ~/Course/DotNet/Advanced/ /mnt/d/DAC0826/Course/DotNet/
+ 1936  exit
+ 1937  clear
+ 1938  cd ..
+ 1939  cd ../..
+ 1940  ls
+ 1941  mkdir ServerTest
+ 1942  cd ServerTest/
+ 1943  dotnet new console -n DemoApp -o DemoApp1
+ 1944  cd DemoApp1/
+ 1945  vi catalog.txt
+ 1946  code .
+ 1947  dotnet run
+ 1948  cd ../..
+ 1949  ls
+ 1950  mkdir Communication
+ 1951  mv ServerTest/ Communication/
+ 1952  cd Communication/ServerTest/DemoApp1/
+ 1953  dotnet run
+ 1954  code .
+ 1955  dotnet run
+ 1956  cp Program.cs Program.cs0
+ 1957  dotnet run
+ 1958  cd ../..
+ 1959  mkdir ClientTest
+ 1960  cd ClientTest/
+ 1961  dotnet new console -n DemoApp -o DemoApp1
+ 1962  cd DemoApp1/
+ 1963  code .
+ 1964  dotnet run chair localhost
+ 1965  dotnet run desk localhost
+ 1966  dotnet run board localhost
+ 1967  dotnet run desk localhost
+ 1968  dotnet run board localhost
+ 1969  dotnet run desk localhost
+ 1970  dotnet run board localhost
+ 1971  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-I.txt
+ 1972  vi ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-I.txt
+ 1973  exit
+ 1974  ls .local/bin/
+ 1975  cd Test
+ 1976  wget -qP store iitdac.met.edu/shared/dotnet/wholesale.db
+ 1977  usql sqlite:./store/wholesale.db 
+ 1978  vi ~/.bashrc 
+ 1979  exec bash
+ 1980  usql sqlite:./store/wholesale.db 
+ 1981  exit
+ 1982  exit
+ 1983  nc localhost 4030
+ 1984  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26morning-III.txt
+ 1985  exit
+ 1986  nc localhost 4030
+ 1987  netstat -pnlt
+ 1988  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26morning-II.txt
+ 1989  exit
+ 1990  history > testallcmd.txt
+ 1991  vi testallcmd.txt 
+ 1992  cp testallcmd.txt /mnt/d/
+ 1993  exit
+ 1994  nc localhost 4030
+ 1995  pwd
+ 1996  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26evening-II.txt

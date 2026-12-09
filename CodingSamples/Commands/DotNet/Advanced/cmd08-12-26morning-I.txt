@@ -1,0 +1,12 @@
+    1  clear
+    2  pwd
+    3  cd Communication/ServerTest/
+    4  ls
+    5  dotnet new console -n DemoApp -o DemoApp2
+    6  cd DemoApp2
+    7  dotnet add package Microsoft.Extensions.Hosting
+    8  code .
+    9  dotnet run
+   10  dotnet run --Server:Port 4020
+   11  dotnet run
+   12  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26morning-I.txt
