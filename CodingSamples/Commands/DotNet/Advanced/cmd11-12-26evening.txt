@@ -1,0 +1,13 @@
+    1  code .
+    2  cd ..
+    3  cp -r DemoApp1/ DemoApp2
+    4  cd DemoApp2/
+    5  code .
+    6  dotnet run
+    7  ls
+    8  cat hits.dat 
+    9  rm hits.dat 
+   10  dotnet run
+   11  rm hits.dat 
+   12  dotnet run --Counting:Volatile false
+   13  history > ~/Course/Commands/DotNet/Advanced/cmd11-12-26evening.txt

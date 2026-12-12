@@ -1,0 +1,20 @@
+    1  cd AspNetCore/
+    2  cd ..
+    3  mkdir AspNetCoreMvc
+    4  cd AspNetCore
+    5  cd ../AspNetCoreMvc/
+    6  mkdir ControllerTest
+    7  cd ControllerTest/
+    8  dotnet new web -n DemoApp -o DemoApp1
+    9  cd DemoApp1/
+   10  code .
+   11  dotnet run
+   12  cp -r ../../../AspNetCore/EndpointTest/DemoApp2/Services/
+   13  cp -r ../../../AspNetCore/EndpointTest/DemoApp2/Services/ .
+   14  dotnet run
+   15  cp -r ../../../EFCore/ConventionsTest/DemoApp/Tourism/ .
+   16  cp -r ../../../EFCore/ConventionsTest/DemoApp/data/ .
+   17  dotnet add package Microsoft.EntityFrameworkCore.Sqlite  -v 10.0.16
+   18  dotnet run
+   19  dotnet watch
+   20  history > ~/Course/Commands/DotNet/Advanced/cmd12-12-26evening.txt
