@@ -1,0 +1,30 @@
+@model List<DemoApp.Tourism.Visitor>
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        <h1>Welcome Visitor</h1>
+        <h3>Our Visitors</h3>
+        <table border="1">
+            <tr>
+                <th>Visitor Name</th>
+                <th>Visit Count</th>
+                <th>Last Visit</th>
+                <th>Star Rating</th>
+            </tr>
+            @foreach(var visitor in Model)
+            {
+                <tr>
+                    <td>@visitor.Id</td>
+                    <td>@visitor.VisitCount</td>
+                    <td>@visitor.LastVisit</td>
+                    <td>@visitor.Stars</td>
+                </tr>
+            }
+        </table>
+        <p>
+            <a href="/Home/Register">Register Visit</a>
+        </p>
+    </body>
+</html>

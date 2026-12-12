@@ -1,0 +1,16 @@
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        @if(Model.VisitorName.Length > 3)
+        {
+            <h1>Welcome @Model.VisitorName</h1>
+        }
+        else
+        {
+            <h2>Welcome Friend</h2>
+        }
+        <b>Number of Greetings: </b>@Model.GreetCount
+    </body>
+</html>
