@@ -1,0 +1,493 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DemoApp/1.0.0": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Sqlite": "10.0.16"
+        },
+        "runtime": {
+          "DemoApp.dll": {}
+        }
+      },
+      "Microsoft.Data.Sqlite.Core/10.0.16": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.14"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Data.Sqlite.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore/10.0.16": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Caching.Memory": "10.0.16",
+          "Microsoft.Extensions.Logging": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Abstractions/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Relational/10.0.16": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "10.0.16",
+          "Microsoft.Extensions.Caching.Memory": "10.0.16",
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Logging": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Relational.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Sqlite/10.0.16": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Sqlite.Core": "10.0.16",
+          "Microsoft.Extensions.Caching.Memory": "10.0.16",
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.16",
+          "Microsoft.Extensions.DependencyModel": "10.0.16",
+          "Microsoft.Extensions.Logging": "10.0.16",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.14",
+          "SQLitePCLRaw.core": "2.1.14"
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Sqlite.Core/10.0.16": {
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "10.0.16",
+          "Microsoft.EntityFrameworkCore.Relational": "10.0.16",
+          "Microsoft.Extensions.Caching.Memory": "10.0.16",
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.16",
+          "Microsoft.Extensions.DependencyModel": "10.0.16",
+          "Microsoft.Extensions.Logging": "10.0.16",
+          "SQLitePCLRaw.core": "2.1.14"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Sqlite.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.Abstractions/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.Memory/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "10.0.16",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Options": "10.0.16",
+          "Microsoft.Extensions.Primitives": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Caching.Memory.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "10.0.0.16",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.16",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Options": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/10.0.16": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16",
+          "Microsoft.Extensions.Primitives": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlite3/2.1.14": {
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.14",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.1.14"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
+            "assemblyVersion": "2.1.14.3207",
+            "fileVersion": "2.1.14.3207"
+          }
+        }
+      },
+      "SQLitePCLRaw.core/2.1.14": {
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
+            "assemblyVersion": "2.1.14.3207",
+            "fileVersion": "2.1.14.3207"
+          }
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlite3/2.1.14": {
+        "runtimeTargets": {
+          "runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a": {
+            "rid": "browser-wasm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm/native/libe_sqlite3.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libe_sqlite3.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-armel/native/libe_sqlite3.so": {
+            "rid": "linux-armel",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-mips64/native/libe_sqlite3.so": {
+            "rid": "linux-mips64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm/native/libe_sqlite3.so": {
+            "rid": "linux-musl-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-riscv64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-s390x/native/libe_sqlite3.so": {
+            "rid": "linux-musl-s390x",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-ppc64le/native/libe_sqlite3.so": {
+            "rid": "linux-ppc64le",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-riscv64/native/libe_sqlite3.so": {
+            "rid": "linux-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-s390x/native/libe_sqlite3.so": {
+            "rid": "linux-s390x",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libe_sqlite3.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x86/native/libe_sqlite3.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib": {
+            "rid": "maccatalyst-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-x64/native/libe_sqlite3.dylib": {
+            "rid": "maccatalyst-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libe_sqlite3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libe_sqlite3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/e_sqlite3.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/e_sqlite3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/e_sqlite3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.provider.e_sqlite3/2.1.14": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.14"
+        },
+        "runtime": {
+          "lib/net6.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
+            "assemblyVersion": "2.1.14.3207",
+            "fileVersion": "2.1.14.3207"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DemoApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Data.Sqlite.Core/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-urQtOA8DwfmcgTXWWyXznvk1UkVkYDz8it3AT/6G6EZ5CREjBnPUFnX0OTB43qVeLRYau5ns1CZy5xsi9VA5zw==",
+      "path": "microsoft.data.sqlite.core/10.0.16",
+      "hashPath": "microsoft.data.sqlite.core.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qwoVrgJ22rLp++53XnK5LFG8xlPjIGggfjOITfwnOlzKdq5toumDSDMQED89e7m7q5N3esanEqkUaanW5EaYTw==",
+      "path": "microsoft.entityframeworkcore/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-T2kfP0qUwgENbmSFgWUhzFeUw8UPXd+RVFju3lQCcGtYhTWZ3XSUy/jypA/FSVagvb1zqZzVPtLMmSJRGQIFlA==",
+      "path": "microsoft.entityframeworkcore.abstractions/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Relational/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tIg2/qG9bgBhksejMon7Qm79H6p+pQZms28Z9u7qKaSFLExEzgLiPyYtjb0rn2ENkUHshtuNDYnCfBvSa/EwJA==",
+      "path": "microsoft.entityframeworkcore.relational/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.relational.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Sqlite/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aAKzVE4WzVBPi2Vaf1+LXsOG8vC6qe4Z1QZK/+psCF9OqHowOoN8yDxAbtO49C3c/qqKqtNLOMUHmSr4Q5ycOw==",
+      "path": "microsoft.entityframeworkcore.sqlite/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.sqlite.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Sqlite.Core/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3/uuI00ekuPAqqWhnKRHQNzaPgNkoar+L01WI/Wi482giAzQ6DZGUeo4H7s9TVbpxoy3cwKm7Yf5FeJ6hshR8g==",
+      "path": "microsoft.entityframeworkcore.sqlite.core/10.0.16",
+      "hashPath": "microsoft.entityframeworkcore.sqlite.core.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uMFj2c8o/gsQKsz0XIaxfyYlg5NE4NzAlEjmhk3WtYTew9XiyiEO1Z4W1GXAqMkA8OjU67dPgKao8fAT2TRsGQ==",
+      "path": "microsoft.extensions.caching.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.caching.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Memory/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-viKzE6iN6joioHKDTPClxsjoAqI6zSJ8vI9zBr1DrFueS1L01h+S7cx8sTazsBGe5FCBLXUk92J4diAiNEQ1Vg==",
+      "path": "microsoft.extensions.caching.memory/10.0.16",
+      "hashPath": "microsoft.extensions.caching.memory.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v/yNkEOxCtEZZ4BwirjeqhdAW5pM9XuwApYMtrxkfe02ebgAdA6puBA2LBPik9iWC8fE5HPfmnlBgmgJZSMO0A==",
+      "path": "microsoft.extensions.configuration.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.configuration.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lsWeN69Zagl5ohY+2dPJ+QgdAuDGwqPpYQmGgVKZ+o+FHrIB7YaUc9TpmnH+2HFJwtt0sZBTxPRRVr+z4HTbhQ==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.16",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kKh8j78Ec09QGH5Vp82pHxlPIa6U1svZPpGDdKSLK9/3sj02Ot93CDLGZQe8rX8T0ga8dGmD4cOJM302qwMzxw==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MTCvZDWqNy4bLfR2fHpndBnbBEz518Ptme0rpIZC1RFY1j5juGv8TLjk8JDlpF1s424bqza/50aGfPTOQqR/1g==",
+      "path": "microsoft.extensions.dependencymodel/10.0.16",
+      "hashPath": "microsoft.extensions.dependencymodel.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uMFk9H4DVkDNlZi8lbiNNOw6mir3fj26opNHe0xYU86pbw4LAtwuCYGqlQehgUtk6xDhNloOudhy0H2lxW4Vmg==",
+      "path": "microsoft.extensions.logging/10.0.16",
+      "hashPath": "microsoft.extensions.logging.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DBqfxE5p/mFWbrJECJHtSUL5PYVjcdFabCdhiolUiMAUNGAI56m2yxKKcpXvWczgNk0YECquO9lC5kh1T9nzig==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.16",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PIYQLRwj8UAXFl+Lzzt5XxqEsUvVoNcreVg4n42k9bcSdsxISgg/9uER+2d0vRvDc/fHVes4BOjP3NUT4KDWdg==",
+      "path": "microsoft.extensions.options/10.0.16",
+      "hashPath": "microsoft.extensions.options.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AsbSnJ2d+0jNwsFl5ifd1L69l0NHk7vyT7cE1nANIblfny2+RRftIoCGEQ7ZmPchgVWKgNbzPa1nPGXO5/AYGA==",
+      "path": "microsoft.extensions.primitives/10.0.16",
+      "hashPath": "microsoft.extensions.primitives.10.0.16.nupkg.sha512"
+    },
+    "SQLitePCLRaw.bundle_e_sqlite3/2.1.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y6K7m+7ODFmGwAC/ApJY3c68Rq4WPgoIj4GOceagaTow5tLzaJwD9invSWzU8bSMTcKOR101a1ZaU0LQ5SoX/Q==",
+      "path": "sqlitepclraw.bundle_e_sqlite3/2.1.14",
+      "hashPath": "sqlitepclraw.bundle_e_sqlite3.2.1.14.nupkg.sha512"
+    },
+    "SQLitePCLRaw.core/2.1.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LqyPmc38sTnZGivatrJ918DhnohR4SUg+I+9ps+nYrh3VC1sRakjpbJfiRLHRstRT7O9l+BOP/zser8vw+qPPw==",
+      "path": "sqlitepclraw.core/2.1.14",
+      "hashPath": "sqlitepclraw.core.2.1.14.nupkg.sha512"
+    },
+    "SQLitePCLRaw.lib.e_sqlite3/2.1.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-h32f78UhMGzr3l2kO8t1+qp7ItqfbmyAFTLjBHqL13/kNeKOR6K6FhOQe/gOzlHnUSFAYNUt3JoVPAEjFRIB9g==",
+      "path": "sqlitepclraw.lib.e_sqlite3/2.1.14",
+      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.1.14.nupkg.sha512"
+    },
+    "SQLitePCLRaw.provider.e_sqlite3/2.1.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-53lrHTKoz5jCmwUjiiYD/mZUr34XCAk+Cd2T5fBrCGs7zI956cBSouWoX5owO67QA45YlzsWKSUJE/Ajc5h1bQ==",
+      "path": "sqlitepclraw.provider.e_sqlite3/2.1.14",
+      "hashPath": "sqlitepclraw.provider.e_sqlite3.2.1.14.nupkg.sha512"
+    }
+  }
+}

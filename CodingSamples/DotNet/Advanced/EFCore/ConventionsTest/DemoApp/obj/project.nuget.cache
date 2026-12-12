@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "DkeKPGMdo5A=",
+  "success": true,
+  "projectFilePath": "/home/cdac/Course/DotNet/Advanced/EFCore/ConventionsTest/DemoApp/DemoApp.csproj",
+  "expectedPackageFiles": [
+    "/home/cdac/.nuget/packages/microsoft.data.sqlite.core/10.0.16/microsoft.data.sqlite.core.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore/10.0.16/microsoft.entityframeworkcore.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.16/microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.16/microsoft.entityframeworkcore.analyzers.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.16/microsoft.entityframeworkcore.relational.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore.sqlite/10.0.16/microsoft.entityframeworkcore.sqlite.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.entityframeworkcore.sqlite.core/10.0.16/microsoft.entityframeworkcore.sqlite.core.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.caching.abstractions/10.0.16/microsoft.extensions.caching.abstractions.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.caching.memory/10.0.16/microsoft.extensions.caching.memory.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.16/microsoft.extensions.configuration.abstractions.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.16/microsoft.extensions.dependencyinjection.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.16/microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.dependencymodel/10.0.16/microsoft.extensions.dependencymodel.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.logging/10.0.16/microsoft.extensions.logging.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.16/microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.options/10.0.16/microsoft.extensions.options.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/microsoft.extensions.primitives/10.0.16/microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+    "/home/cdac/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/2.1.14/sqlitepclraw.bundle_e_sqlite3.2.1.14.nupkg.sha512",
+    "/home/cdac/.nuget/packages/sqlitepclraw.core/2.1.14/sqlitepclraw.core.2.1.14.nupkg.sha512",
+    "/home/cdac/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.14/sqlitepclraw.lib.e_sqlite3.2.1.14.nupkg.sha512",
+    "/home/cdac/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.14/sqlitepclraw.provider.e_sqlite3.2.1.14.nupkg.sha512"
+  ],
+  "logs": []
+}
