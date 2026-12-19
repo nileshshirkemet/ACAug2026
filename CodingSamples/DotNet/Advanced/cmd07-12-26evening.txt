@@ -1,0 +1,14 @@
+    1  cd Course/DotNet/Advanced/Communication/ServerTest/DemoApp1/
+    2  start bin/Debug/net10.0/DemoApp
+    3  cd ../..
+    4  cd ClientTest/
+    5  ls
+    6  dotnet new console -n DemoApp -o DemoApp2
+    7  cd DemoApp2/
+    8  code .
+    9  dotnet run localhost
+   10  ls
+   11  ll
+   12  dotnet run localhost
+   13  ls ../../ServerTest/DemoApp1/
+   14  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26evening.txt

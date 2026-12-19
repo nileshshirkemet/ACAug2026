@@ -1,0 +1,11 @@
+    1  wget -qO- iitdac.met.edu/shared/dotnet/catalogs.tar.gz | tar x
+    2  dotnet run
+    3  usql sqlite:./catalogs/secondary.db 
+    4  usql sqlite://./catalogs/secondary.db 
+    5  sqlite3 catalogs/secondary.db 
+    6  usql sql:./catalogs/secondary.db 
+    7  usql sq:./catalogs/secondary.db 
+    8  usql sqlite3://./catalogs/secondary.db 
+    9  dotnet add package Microsoft.Data.Sqlite
+   10  sqlite3 catalogs/secondary.db 
+   11  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26evening-I.txt

@@ -1,0 +1,70 @@
+    1  clear
+    2  cd BackendTest/
+    3  ls
+    4  mkdir ModelLib
+    5  cd ModelLib/
+    6  dotnet new classlib -n Shopping
+    7  cd Shopping/
+    8  ls
+    9  rm Class1.cs 
+   10  dotnet add package Microsoft.EntityFrameworkCore.SqlServer -v 10.0.16
+   11  code .
+   12  cd ..
+   13  dotnet new mstest -n Shopping.Tests
+   14  cd Shopping.Tests/
+   15  dotnet add reference ../Shopping
+   16  dotnet build
+   17  code .
+   18  dotnet test
+   19  cd ..
+   20  ls
+   21  dotnet new web -n ServerApp
+   22  cd ServerApp/
+   23  dotnet add reference ../ContractLib/
+   24  dotnet add reference ../ModelLib/Shopping
+   25  dotnet add package Grpc.AspNetCore.Server
+   26  code .
+   27  vi ../ContractLib/order_manager.proto 
+   28  dotnet build
+   29  start
+   30  cd ..
+   31  mkdir DemoApp
+   32  cd DemoApp/
+   33  wget -q iitdac.met.edu/shared/project/Program.py
+   34  ls
+   35  vi Program.py 
+   36  code Program.py 
+   37  python -m grpc_tools.protoc --python_out=. --grpc_python_out=. order_manager.proto -I ../ContractLib/
+   38  python Program.py CU201
+   39  ls
+   40  python Program.py CU204
+   41  python Program.py CU203
+   42  python Program.py CU204
+   43  python Program.py CU204 203 20
+   44  python Program.py CU204
+   45  python Program.py CU204 208 30
+   46  history > ~/Course/Commands/DotNet/Advanced/cmd15-12-26evening-I.txt
+   47  python Program.py CU204
+   48  python Program.py CU201
+   49  cd ..
+   50  ls
+   51  cd ..
+   52  mkdir FrontendTest
+   53  cd FrontendTest/
+   54  dotnet new web -n ServerApp 
+   55  cd ServerApp/
+   56  rm -r Properties/
+   57  dotnet add reference ../../BackendTest/ContractLib
+   58* dotnet add package Grpc.Net.ClientFactory
+   59  dotnet add package Microsoft.Bcl.Cryptography
+   60  dotnet add package Microsoft.Bcl.Cryptography -v 10.0.16
+   61  dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer -v 10.0.16
+   62  code .
+   63  wget -q iitdac.met.edu/shared/project/MailCap.py
+   64  ls
+   65  start python MailCap.py 
+   66  cat MailCap.py 
+   67  dotnet run
+   68  vi ../../BackendTest/ContractLib/order_manager.proto 
+   69  dotnet run
+   70  history > ~/Course/Commands/DotNet/Advanced/cmd16-12-26morning-I.txt

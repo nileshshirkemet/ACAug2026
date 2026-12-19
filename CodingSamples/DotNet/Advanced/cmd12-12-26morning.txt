@@ -1,0 +1,11 @@
+    1  clear
+    2  cd AspNetCore/
+    3  ls
+    4  mv EndpoinTest/ EndpointTest
+    5  mkdir MiddlewareTest
+    6  cd MiddlewareTest/
+    7  cp -r ../EndpointTest/DemoApp1 DemoApp
+    8  cd DemoApp/
+    9  code .
+   10  dotnet run
+   11  history > ~/Course/Commands/DotNet/Advanced/cmd12-12-26morning.txt

@@ -1,0 +1,51 @@
+    1  clear
+    2  cd ~/Course/Foundations/Basics/
+    3  ls
+    4  vi dijkstra.s 
+    5  as -o dijkstra.o dijkstra.s
+    6  vi proceduretest2.s 
+    7  as proceduretest2.s 
+    8  ld -o program a.out dijkstra.o runtime.o 
+    9  ./program 
+   10  vi ../Functions/extfunctest2.cpp 
+   11  ld -shared -o dijkstra.so dijkstra.o
+   12  ls
+   13  code dynlnktest.py
+   14  python3 dynlnktest.py 
+   15  cd ~/Course/DotNet/
+   16  ls
+   17  mkdir Advanced
+   18  cd Advanced/
+   19  ls
+   20  mkdir Interoperation
+   21  cd Interoperation/
+   22  mkdir LibImportTest
+   23  cd LibImportTest/
+   24  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+   25  ls
+   26  cd DemoApp1/
+   27  ls
+   28  dotnet build
+   29  cp ~/Course/Foundations/Basics/dijkstra.so bin/Debug/net10.0/
+   30  code .
+   31  dotnet run 24 36
+   32  rm bin/Debug/net10.0/dijkstra.so 
+   33  dotnet run 24 36
+   34  cp ~/Course/Foundations/Basics/dijkstra.so ,
+   35  ls
+   36  rm ,
+   37  cp ~/Course/Foundations/Basics/dijkstra.so .
+   38  dotnet run 24 36
+   39  mv dijkstra.so bin/Debug/net10.0/
+   40  dotnet run 24 36
+   41  dotnet run 4999995 5999994
+   42  ildasm bin/Debug/net10.0/DemoApp.dll
+   43  history > ~/Course/Commands/DotNet/Fundamentals/cmd04-12-26morning.txt
+   44  cp -r ~/Course/Commands/DotNet/Fundamentals/ /mnt/d/DAC0826/Course/Commands/DotNet/
+   45  cp -r ~/Course/DotNet/Fundamentals/ /mnt/d/DAC0826/Course/DotNet/
+   46  cp -r ~/Course/Commands/DotNet/Fundamentals/ /mnt/d/DAC0826/Course/Commands/DotNet/
+   47  cp -r ~/Course/DotNet/Fundamentals/ /mnt/d/DAC0826/Course/DotNet/
+   48  pwd
+   49  history > ~/Course/Commands/DotNet/Advanced/cmd04-12-26morning.txt
+   50  mkdir ~/Course/Commands/DotNet/Advanced
+   51  history > ~/Course/Commands/DotNet/Advanced/cmd04-12-26morning.txt

@@ -1,0 +1,32 @@
+    1  dotnet run CU201
+    2  dotnet run CU202
+    3  dotnet run CU206
+    4  usql msql://dac:metiit@iitdac.met.edu/appdb
+    5  usql mssql://dac:metiit@iitdac.met.edu/appdb
+    6  dotnet run CU204
+    7  dotnet run CU204 202 15
+    8  dotnet run CU204
+    9  dotnet run CU203
+   10  dotnet run CU203 108 12
+   11  dotnet run CU203 204 12
+   12  cd ..
+   13  dotnet new classlib -n Sales -o SalesLib
+   14  cd SalesLib/
+   15  code .
+   16  dotnet build
+   17  cd ..
+   18  dotnet new console -n DemoApp -o DemoApp2
+   19  cd DemoApp2/
+   20  dotnet add reference ../SalesLib/
+   21  dotnet add package Microsoft.EntityFrameworkCore.SqlServer -v 10.0.16
+   22  code .
+   23  dotnet run 0
+   24  dotnet run 202
+   25  dotnet run 204
+   26  wget -qP data iitdac.met.edu/shared/data/shop.db
+   27  ls data/
+   28  dotnet add package Microsoft.EntityFrameworkCore.Sqlite -v 10.0.16
+   29  dotnet run 0
+   30  dotnet run 0 data/shop.db 
+   31  dotnet run 101 data/shop.db 
+   32  history > ~/Course/Commands/DotNet/Advanced/cmd10-12-26evening.txt

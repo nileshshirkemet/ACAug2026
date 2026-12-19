@@ -1,0 +1,20 @@
+    1  clear
+    2  cd ..
+    3  pwd
+    4  cd ..
+    5  clear
+    6  start
+    7  cd FrontendTest/ServerApp/
+    8  start python MailCap.py 
+    9  code .
+   10  vi ../../BackendTest/ContractLib/order_manager.proto 
+   11  dotnet run
+   12  dotnet build -c Release
+   13  start
+   14  cd ..
+   15  npm create --yes vite@latest DemoApp -- --template react-ts --no-interactive
+   16  cd DemoApp/
+   17  npm install
+   18  code .
+   19  npm run dev
+   20  history > ~/Course/Commands/DotNet/Advanced/cmd16-12-26evening-I.txt

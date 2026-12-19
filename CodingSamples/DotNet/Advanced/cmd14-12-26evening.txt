@@ -1,0 +1,12 @@
+    1  clear
+    2  cd AspNetCoreMvc/RazorPages/
+    3  ls
+    4  dotnet new web -n DemoApp -o DemoApp2
+    5  cd DemoApp2
+    6  rm -r Properties/ appsettings.*
+    7  dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+    8  dotnet add package Microsoft.EntityFrameworkCore.SqlServer -v 10.0.16
+    9  code .
+   10  dotnet run
+   11  history >/Course/Commands/DotNet/Advanced/cmd14-12-26evening.txt
+   12  history > ~/Course/Commands/DotNet/Advanced/cmd14-12-26evening.txt

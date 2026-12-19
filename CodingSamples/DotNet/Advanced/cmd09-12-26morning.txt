@@ -1,0 +1,26 @@
+    1  code .
+    2  dotnet run
+    3  start ./bin/Debug/net10.0/DemoApp
+    4  cd ../../ClientTest/DemoApp2/
+    5  ls
+    6  dotnet run localhost
+    7  curl iitdac.met.edu/shop/pendrive
+    8  curl iitdac.met.edu/shop/pencil
+    9  curl iitdac.met.edu/shop/ups
+   10  curl -H "Accept: text/plain" iitdac.met.edu/shop/ups
+   11  curl -H "Accept: application/xml" iitdac.met.edu/shop/ups
+   12  cd ..
+   13  ls
+   14  cd ..
+   15  ls
+   16  cd ..
+   17  ls
+   18  cp -r Commands/ /mnt/d/ACAug2026/CodingSamples/ .
+   19  ls
+   20  cd Commands/
+   21  cd DotNet/Advanced/
+   22  ls
+   23  history > cmd09-12-26morning
+   24  vo cmd09-12-26morning 
+   25  vi cmd09-12-26morning 
+   26  history > cmd09-12-26morning.txt

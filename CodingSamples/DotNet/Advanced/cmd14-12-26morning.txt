@@ -1,0 +1,24 @@
+    1  pwd
+    2  _c;ear
+    3  cls
+    4  clear
+    5  dotnet run
+    6  cd AspNetCoreMvc/ControllerTest/DemoApp2
+    7  dotnet run
+    8  cd ../..
+    9  mkdir RazorPages
+   10  cd RazorPages/
+   11  dotnet new web -n DemoApp -o DemoApp1
+   12  cd DemoApp1/
+   13  rm -r Properties/ appsettings.*
+   14  code .
+   15  dotnet run
+   16  cp -r ../../../AspNetCore/EndpointTest/DemoApp2/Services/ .
+   17  dotnet run
+   18  cd ..
+   19  ls
+   20  cd Course/
+   21  ls
+   22  cp -r DotNet/Advanced/ /mnt/d/ACAug2026/CodingSamples/DotNet/
+   23  cd Commands/DotNet/Advanced/
+   24  history >cmd14-12-26morning.txt

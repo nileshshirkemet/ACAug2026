@@ -1,0 +1,5 @@
+    1  pwd
+    2  ./bin/Debug/net10.0/ServerApp 
+    3  dotnet build -c Release
+    4  ./bin/Release/net10.0/ServerApp 
+    5  history > ~/Course/Commands/DotNet/Advanced/cmd16-12-26morning-II.txt

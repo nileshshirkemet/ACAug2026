@@ -1,0 +1,18 @@
+    1  pwd
+    2  cd ..
+    3  cd ../..
+    4  cd DotNet/Advanced/
+    5  mkdir Microservices
+    6  cd Microservices/
+    7  mkdir BackendTest
+    8  cd BackendTest/
+    9  dotnet new classlib -n Sales -o ContractLib
+   10  cd ContractLib/
+   11  dotnet add package Grpc
+   12  dotnet add package Grpc.Tools
+   13  dotnet add package Google.Protobuf
+   14  code .
+   15  dotnet build
+   16  cd ~/Course/
+   17  cd Commands/DotNet/Advanced/
+   18  history > cmd15-12-26morning.txt 

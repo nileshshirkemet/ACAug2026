@@ -1,0 +1,43 @@
+    1  clear
+    2  cd ..
+    3  cd ../..
+    4  ls
+    5  mkdir EFCore
+    6  cd EFCore/
+    7  mkdir ConventionsTest
+    8  cd ConventionsTest/
+    9  dotnet new console -n DemoApp
+   10  cd DemoApp/
+   11  ls
+   12  dotnet add package Microsoft.EntityFrameworkCore.Sqlite
+   13  dotnet add package Microsoft.EntityFrameworkCore.Sqlite -v 10.*
+   14  code .
+   15  mkdir data
+   16  ls data/
+   17  dotnet run
+   18  ls data/
+   19  sqlite3 data/site.db 
+   20  dotnet run
+   21  dotnet run Pratik
+   22  dotnet run Akash
+   23  dotnet run Nidhi
+   24  dotnet run Akash
+   25  dotnet run
+   26  sqlite3 data/site.db 
+   27  usql sqlite:./data/site.db 
+   28  dotnet run Nidhi
+   29  dotnet run
+   30  dotnet run Gauri
+   31  dotnet run Akash
+   32  dotnet run
+   33  cd ../
+   34  cd ..
+   35  mkdir ConfigurationTest
+   36  cd ConfigurationTest/
+   37  dotnet new console -n DemoApp -o DemoApp1
+   38  cd DemoApp1/
+   39  usql mssql://dac:metiit@iitdac.met.edu/appdb
+   40  wget iitdac.met.edu/shared/data/shopms.sql
+   41  code .
+   42  dotnet add package Microsoft.EntityFrameworkCore.SqlServer -v 10.0.16
+   43  history > ~/Course/Commands/DotNet/Advanced/cmd10-12-26morning.txt

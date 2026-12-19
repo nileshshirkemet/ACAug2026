@@ -1,0 +1,12 @@
+    1  ls
+    2  cd ..
+    3  mkdir NativeLibTest
+    4  cd NativeLibTest/
+    5  ls
+    6  dotnet new console -n DemoApp --use-program-main
+    7  cd DemoApp/
+    8  wget -qO- iitdac.met.edu/shared/native/legacy/x64/asset.tar.gz | tar x
+    9  code .
+   10  dotnet run 9000 6 native/libddb.so 
+   11  dotnet run 9000 6 native/libsyd.so
+   12  history > ~/Course/Commands/DotNet/Advanced/cmd05-12-26morning.txt

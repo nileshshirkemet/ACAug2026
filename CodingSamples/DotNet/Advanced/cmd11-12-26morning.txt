@@ -1,0 +1,16 @@
+    1  clear
+    2  cd ..
+    3  mkdir AspNetCore
+    4  cd AspNetCore/
+    5  code welcome.html
+    6  python3 -m http.server 5000
+    7  mkdir EndpoinTest
+    8  cd EndpoinTest/
+    9  dotnet new console -n DemoApp -o DemoApp1
+   10  cd DemoApp1/
+   11  code .
+   12  dotnet run
+   13  dotnet run --Urls "http://localhost:5010"
+   14  dotnet run --Urls "http://[::]:5010"
+   15  dotnet run
+   16  history > ~/Course/Commands/DotNet/Advanced/cmd11-12-26morning.txt
