@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        <h1>Welcome Visitor</h1>
+        <b>Current Time: </b><span id="timeOutput"></span>
+        <script>
+            window.onload = async function(){
+                const response = await fetch("/api/clock/time");
+                document.getElementById("timeOutput").innerText = await  response.text();
+            };
+        </script>
+    </body>
+</html>

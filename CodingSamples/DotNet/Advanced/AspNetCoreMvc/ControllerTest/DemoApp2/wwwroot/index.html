@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        <h1>Welcome Visitor</h1>
+        <hr/>
+        <h3>Our Visitors</h3>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Visitor Name</th>
+                    <th>Visit Count</th>
+                    <th>Last Visit</th>
+                    <th>Star Rating</th>
+                </tr>
+            </thead>
+            <tbody id="visitorRows"></tbody>
+        </table>
+        <hr/>
+        <h3>Register Visit</h3>
+        <p>
+            <b>Your Name: </b>
+            <input id="personInput" />
+        </p>
+        <p>
+            <b>Experience: </b>
+            <select id="rankingSelect">
+                <option value="5">Fantastic</option>
+                <option value="4">Fine</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Pathetic</option>
+            </select>
+        </p>
+        <button id="registerButton">Confirm</button>
+        <script>
+            const $ = id => document.getElementById(id);
+            window.onload = loadVisitors = async function(){
+                const response = await fetch("/api/feedbacks");
+                const visitors = await response.json();
+                $("visitorRows").innerHTML = visitors.map(v => `
+                    <tr>
+                        <td>${v.id}</td>
+                        <td>${v.visitCount}</td>
+                        <td>${new Date(v.lastVisit).toLocaleString("sv-SE")}</td>
+                        <td>${v.stars.replaceAll("*", "\u{2606}")}</td>
+                    </tr>
+                `).join("");
+            };
+            $("registerButton").onclick = async function(){
+                const request = {
+                    method: "put",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({
+                        person: $("personInput").value,
+                        ranking: $("rankingSelect").value
+                    })
+                };
+                const response = await fetch("/api/feedbacks", request);
+                if(response.ok)
+                    await loadVisitors();
+                else
+                    alert("Registration failed due to invalid input!");
+            };
+        </script>
+    </body>
+</html>
