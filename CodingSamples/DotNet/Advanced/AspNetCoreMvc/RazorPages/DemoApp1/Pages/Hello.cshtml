@@ -1,0 +1,29 @@
+@page "/{Greet}"
+@functions {
+
+    private string choice;
+
+    private static int next;
+
+    [BindProperty(Name = "user", SupportsGet = true)]
+    public string Person { get; set; } = "Friend";
+
+    public void OnGet()
+    {
+        string[] choices = ["violet", "indigo", "blue", "green", "yellow", "orange", "red"];
+        choice = choices[next++ % 7];  
+    }
+}
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        <h1 style="color: @choice;">@RouteData.Values["Greet"] @Person</h1>
+        <form>
+            <b>Name:</b>
+            <input name="user" value="@Person"/>
+            <input type="submit" value="Update" />
+        </form>
+    </body>
+</html>

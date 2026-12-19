@@ -1,0 +1,20 @@
+@page
+@inject DemoApp.Services.ISimpleCounter counting
+@{
+    int token = Environment.TickCount % 1000000;
+    long hits = counting.CountNext("common");
+}
+<html>
+    <head>
+        <title>DemoApp</title>
+    </head>
+    <body>
+        <h1>Welcome Visitor</h1>
+        <p>
+            <b>Your Visit Token: </b>@token
+        </p>
+        <p>
+            <b>Number of Hits: </b>@hits
+        </p>
+    </body>
+</html>
