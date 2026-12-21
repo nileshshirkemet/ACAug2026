@@ -1,5 +1,0 @@
-if mvn -q clean compile dependency:copy-dependencies; then
-	java @opt -cp target/classes/:target/dependency/* app.Program $*
-fi
-
-
