@@ -1,0 +1,6 @@
+app/layers/user/interfaces/ShopView.class
+app/layers/data/access/ItemInfo.class
+app/layers/data/access/NetItemStore.class
+app/Program.class
+app/layers/data/access/WebItemStore.class
+app/layers/data/access/ShopModel.class
