@@ -1,0 +1,4 @@
+chair=COST is 4500.00 with STOCK of 20
+desk=COST is 3500.00 with STOCK of 30
+cabinet=COST is 2500.00 with STOCK of 40
+board=COST is 1500.00 with STOCK of 10
