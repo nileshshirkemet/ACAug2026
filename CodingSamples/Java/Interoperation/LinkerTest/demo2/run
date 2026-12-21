@@ -1,2 +1,0 @@
-javac -d classes module-info.java app/*.java
-java -p classes --enable-native-access=demo -Djava.library.path=.:native -m demo/app.Program $*
