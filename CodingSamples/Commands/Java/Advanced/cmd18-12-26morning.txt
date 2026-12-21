@@ -1,0 +1,44 @@
+    1  cd ~/Course/Java/Advanced/Communication/ServerTest/demo1/
+    2  code .
+    3  ./run 
+    4  cp app/Program.java app/Program.java0
+    5  ./run 
+    6  cd ../..
+    7  ls
+    8  mkdir ClientTest
+    9  cd ClientTest/
+   10  mkdir demo1
+   11  cd demo1
+   12  mkdir app
+   13  touch app/Program.java
+   14  code .
+   15  cp ../../ServerTest/demo1/run .
+   16  cat ~/Course/DotNet/Advanced/Communication/ClientTest/DemoApp1/Program.cs 
+   17  ./run chair localhost
+   18  ./run desk localhost
+   19  ./run table localhost
+   20  cd ..
+   21  ls
+   22  cd ..
+   23  wget iitdac.met.edu/shared/java/newmvnproj
+   24  ll
+   25  chmod +x newmvnproj 
+   26  ll
+   27  cd Communication/ClientTest/
+   28  ls
+   29  ../../newmvnproj
+   30  ../../newmvnproj simple-app demo2
+   31  cd demo2/
+   32  ls
+   33  code .
+   34  ./run localhost
+   35  cd ../../
+   36  ls
+   37  cd ServerTest/
+   38  ls
+   39  ../../newmvnproj simple-app demo2
+   40  cd demo2
+   41  ls
+   42  code .
+   43  ./run 
+   44  history > ~/Course/Commands/Java/Advanced/cmd18-12-26morning.txt

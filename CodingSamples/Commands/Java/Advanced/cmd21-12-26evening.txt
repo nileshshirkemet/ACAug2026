@@ -1,0 +1,27 @@
+    1  cd Course/Java/Advanced/
+    2  ls
+    3  mkdir Servlets
+    4  cd Servlets/
+    5  mkdir WebServletTest
+    6  cd WebServletTest/
+    7  ../../newmvnproj jetty-webapp demo1
+    8  cd demo1/
+    9  ls
+   10  code .
+   11  ./run 
+   12  history > ~/Course/Commands/Java/Advanced/cmd21-12-26morning.txt
+   13  ls ~/Course/Commands/Java/Advanced/
+   14  vi ~/Course/Commands/Java/Advanced/cmd21-12-26morning.txt
+   15  cp -r ~/Course/Commands/Java/Advanced/ /mnt/d/ACAug2026/CodingSamples/Commands/Java/
+   16  cp -r ~/Course/Java/Advanced/ /mnt/d/ACAug2026/CodingSamples/Java/
+   17  clear
+   18  code .
+   19  ./run 
+   20  cd ..
+   21  ../../newmvnproj jetty-webapp demo2
+   22  cd demo2/
+   23  code .
+   24  ./run 
+   25  cp ~/Course/DotNet/Advanced/AspNetCoreMvc/ControllerTest/DemoApp2/wwwroot/index.html src/main/webapp/
+   26  ./run 
+   27  history > ~/Course/Commands/Java/Advanced/cmd21-12-26evening.txt

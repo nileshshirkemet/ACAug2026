@@ -1,0 +1,37 @@
+    1  cd ~/Course/Java/
+    2  ls
+    3  mkdir Advanced
+    4  cd Advanced/
+    5  mkdir Interoperation
+    6  cd Interoperation/
+    7  javap java.lang.Object
+    8  mkdir LinkerTest
+    9  cd LinkerTest/
+   10  mkdir demo1
+   11  cd demo1/
+   12  mkdir app
+   13  code .
+   14  javac -d classes app/Program.java 
+   15  java -cp classes/ app.Program 
+   16  javac -d classes module-info.java app/Program.java 
+   17  java -p classes -m demo/app.Program
+   18  chmod +x run 
+   19  ./run 
+   20  cp ~/Course/Foundations/Basics/dijkstra.so .
+   21  ls
+   22  pwd
+   23  ./run 24 36
+   24  objdump -t dijkstra.so 
+   25  cd ...
+   26  cd ..
+   27  cp -r demo1/ demo2
+   28  cd demo2/
+   29  rm dijkstra.so 
+   30  code .
+   31  cp -r ~/Course/DotNet/Advanced/Interoperation/NativeLibTest/DemoApp/native/ .
+   32  ./run 9000 6 ddb
+   33  ./run 9000 6 syd
+   34  pwd
+   35  history > ~/Course/Commands/Java/Advanced/cmd17-12-26morning.txt
+   36  pwd
+   37  history > ~/Course/Commands/Java/Advanced/cmd17-12-26morning.txt

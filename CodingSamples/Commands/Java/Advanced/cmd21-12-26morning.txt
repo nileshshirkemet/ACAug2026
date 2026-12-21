@@ -1,0 +1,12 @@
+    1  cd Course/Java/Advanced/
+    2  ls
+    3  mkdir Servlets
+    4  cd Servlets/
+    5  mkdir WebServletTest
+    6  cd WebServletTest/
+    7  ../../newmvnproj jetty-webapp demo1
+    8  cd demo1/
+    9  ls
+   10  code .
+   11  ./run 
+   12  history > ~/Course/Commands/Java/Advanced/cmd21-12-26morning.txt

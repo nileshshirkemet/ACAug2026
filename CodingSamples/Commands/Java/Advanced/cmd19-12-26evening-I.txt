@@ -1,0 +1,42 @@
+    1  clear
+    2  pwd
+    3  cd ..
+    4  ../../newmvnproj simple-app demo2
+    5  cd demo2/
+    6  ls
+    7  code .
+    8  ./run 
+    9  ./run CU104 105 16
+   10  ./run CU103 108 12
+   11  ./run CU103 101 12
+   12  cd ../..
+   13  mkdir StoredProcTest
+   14  cd StoredProcTest/
+   15  ../../newmvnproj simple-app demo
+   16* 
+   17  wget -q iitdac.met.edu/shared/data/salesora.sql
+   18  cat salesora.sql 
+   19  code .
+   20  ./run CU102 103 9
+   21  ./run CU105 102 8
+   22  cd ../../SQLExecTest/
+   23  ls
+   24  ../../newmvnproj simple-lib tours
+   25  cd tours/
+   26  ls
+   27  wget -q iitdac.met.edu/shared/data/sitemy.sql
+   28  ls
+   29  cat sitemy.sql 
+   30  usql mysql://root:root@127.0.0.1 -c "create database site"
+   31  usql mysql://root:root@127.0.0.1/site -f sitemy.sql 
+   32  usql mysql://root:root@127.0.0.1/site 
+   33  code .
+   34  mvn test
+   35  mvn -q test
+   36  mvn  test
+   37  usql mysql://root:root@127.0.0.1/site "select * from visitors"
+   38  usql mysql://root:root@127.0.0.1/site -c "select * from visitors"
+   39  mvn  test
+   40  usql mysql://root:root@127.0.0.1/site -c "select * from visitors"
+   41  mvn install -DskipTests
+   42  history > ~/Course/Commands/Java/Advanced/cmd19-12-26evening-I.txt

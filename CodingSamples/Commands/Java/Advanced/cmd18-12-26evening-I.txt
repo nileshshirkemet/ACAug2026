@@ -1,0 +1,5 @@
+    1  clear
+    2  ./run 
+    3  wget -qO- iitdac.met.edu/shared/java/catalogs.tar.gz | tar x
+    4  ./run 
+    5  history > ~/Course/Commands/Java/Advanced/cmd18-12-26evening.txt

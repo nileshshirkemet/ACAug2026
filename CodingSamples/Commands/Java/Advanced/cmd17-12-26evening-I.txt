@@ -1,0 +1,31 @@
+    1  ls
+    2  mkdir ArenaTest
+    3  cd ArenaTest/
+    4  mkdir demo
+    5  cd demo/
+    6  cp -r ~/Course/DotNet/Advanced/Interoperation/LibImportTest/DemoApp2/native/ .
+    7  mkdir app
+    8  touch app/Program.java
+    9  code .
+   10  chmod +x run 
+   11  ./run 100 4
+   12  ./run 1000 3
+   13  ./run 100 4
+   14  ./run 100 6
+   15  cd ../..
+   16  cd ..
+   17  mkdir Communication
+   18  cd Communication/
+   19  mkdir ServerTest
+   20  cd ServerTest/
+   21  mkdir demo1
+   22  cd demo1/
+   23  cp ~/Course/DotNet/Advanced/Communication/ServerTest/DemoApp1/catalog.txt .
+   24  cat catalog.txt 
+   25  mkdir app
+   26  touch app/Program.java
+   27  cp ../../../Interoperation/ArenaTest/demo/run .
+   28  vi run 
+   29  code .
+   30  ./run 
+   31  history > ~/Course/Commands/Java/Advanced/cmd17-12-26evening-I.txt
