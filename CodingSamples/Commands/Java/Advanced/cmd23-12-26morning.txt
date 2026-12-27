@@ -1,0 +1,9 @@
+    1  pwd
+    2  code .
+    3  ./run 
+    4  cd ..
+    5  ../../newmvnproj tomcat-webapp demo2
+    6  cd demo2/
+    7  code .
+    8  ./run 
+    9  history > ~/Course/Commands/Java/Advanced/cmd23-12-26morning.txt

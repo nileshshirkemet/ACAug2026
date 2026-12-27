@@ -1,0 +1,1000 @@
+ 1029  cd Basic
+ 1030  cd Basics
+ 1031  clear
+ 1032  ls
+ 1033  cd UserDefTypeTest/
+ 1034  ls
+ 1035  cd demo1
+ 1036  ls'
+ 1037  ls
+ 1038  vi run
+ 1039  clear
+ 1040  cd ..
+ 1041  ls
+ 1042  cd ..
+ 1043  ls
+ 1044  cd Inheritance/
+ 1045  ls
+ 1046  cd SubclassTest/
+ 1047  ls
+ 1048  cd demo1
+ 1049  clear
+ 1050  ls
+ 1051  cd payroll/
+ 1052  ls
+ 1053  vi Employee.java 
+ 1054  vi SalesPerson.java 
+ 1055  ls
+ 1056  cd ..
+ 1057  ls
+ 1058  vi run
+ 1059  ls classes
+ 1060  ls classes/payroll
+ 1061  vi run
+ 1062  ls
+ 1063  cd Nilesh/Course/Foundations/Inheritance/
+ 1064  ls
+ 1065  vi boards2.h
+ 1066  cd Nilesh/Course/Foundations/Inheritance/
+ 1067  ls
+ 1068  vi rttitest1.cpp
+ 1069  vi rttitest2.cpp
+ 1070  vi adttest.cpp 
+ 1071  ls
+ 1072  cd Nilesh/
+ 1073  ls
+ 1074  cd Course
+ 1075  ls
+ 1076  cd Foundations/
+ 1077  ls
+ 1078  cd Inheritance/
+ 1079  ls
+ 1080  clear
+ 1081  ls
+ 1082  vi boards1.cpp
+ 1083  javac Program.java 
+ 1084  java Program 
+ 1085  javac Program.java
+ 1086  java Program 
+ 1087  ls Course/Java/Fundamentals/
+ 1088  ls Course/Java
+ 1089  ls Course/Java/Fundamentals/
+ 1090  ls Course/Java/Fundamentals/Basics/
+ 1091  exit
+ 1092  ls
+ 1093  cd Nilesh
+ 1094  ls
+ 1095  cd Course
+ 1096  ls
+ 1097  cd Java
+ 1098  ls
+ 1099  cd Fundamentals/
+ 1100  ls
+ 1101  cd Basic/
+ 1102  cd Basics
+ 1103  ls
+ 1104  cd ..
+ 1105  ls
+ 1106  cd Java
+ 1107  ls
+ 1108  cd Fundamentals/
+ 1109  ls
+ 1110  cd Basics
+ 1111  ls
+ 1112  cd ..
+ 1113  cd Course
+ 1114  ls
+ 1115  cd Java
+ 1116  ls
+ 1117  cd Fundamentals/
+ 1118  ls
+ 1119  cd Inheritance/
+ 1120  ls
+ 1121  cd SubclassTest/
+ 1122  ls
+ 1123  cd demo1
+ 1124  ls
+ 1125  cd ..
+ 1126  ls
+ 1127  cd InterfaceTest/
+ 1128  ls
+ 1129  cd ..
+ 1130  ls
+ 1131  cd ..
+ 1132  cd ~/Nilesh/
+ 1133  pwd
+ 1134  ls
+ 1135  cd Course
+ 1136  ls
+ 1137  cd Java
+ 1138  ls
+ 1139  cd Fundamentals/Basics/
+ 1140  ls
+ 1141  cd ..
+ 1142  ls
+ 1143  cd Java/
+ 1144  ls
+ 1145  cd Fundamentals/Basics/
+ 1146  ls
+ 1147  cd ..
+ 1148  cp -r /mnt/d/ACAug2026/CodingSamples/Commands/ .
+ 1149  cp -r /mnt/d/ACAug2026/CodingSamples/Java/ .
+ 1150  ls
+ 1151  cd Java
+ 1152  ls
+ 1153  cd Fundamentals/Basics/
+ 1154  ls
+ 1155  cd ...
+ 1156  clear
+ 1157  cp -r /mnt/d/ACAug2026/CodingSamples/Java/Fundamentals/Basics/ .
+ 1158  ls
+ 1159  cd Inheritance/
+ 1160  ls
+ 1161  cd HospitalApp/
+ 1162  code .
+ 1163  ls
+ 1164  javac -d classes *.java
+ 1165  vi Patient.java 
+ 1166  clear
+ 1167  ls
+ 1168  javac Patient.java
+ 1169  ls
+ 1170  rm -r classes
+ 1171  rm Patient.class
+ 1172  ls
+ 1173  rm Program.class
+ 1174  ls
+ 1175  vi Program.java 
+ 1176  javac -d . Patient.java
+ 1177  ls
+ 1178  javac Program.java 
+ 1179  ls
+ 1180  rm -r Hospital/
+ 1181  clear
+ 1182  javac -d classes Patient.java
+ 1183  ls
+ 1184  ls classes/Hospital/
+ 1185  clear
+ 1186  java Program
+ 1187  java -cp classes Program
+ 1188  java -cp classes:. Program
+ 1189  vi Program.java 
+ 1190  clear\
+ 1191  clear
+ 1192  java -cp classes:. Program
+ 1193  javac Program.java
+ 1194  javac -cp classes Program.java
+ 1195  clear
+ 1196  java -cp classes:. Program
+ 1197  cd ..
+ 1198  ls
+ 1199  cd ~
+ 1200  ls
+ 1201  cd Course/
+ 1202  ls
+ 1203  pwd
+ 1204  cd ..
+ 1205  cd Nilesh/
+ 1206  ls
+ 1207  cd Java/
+ 1208  ls
+ 1209  cd Fundamentals/
+ 1210  ls
+ 1211  cd Inheritance/
+ 1212  ls
+ 1213  cd HospitalApp/
+ 1214  ls
+ 1215  clear
+ 1216  ls
+ 1217  rm -r classes
+ 1218  ls
+ 1219  rm Program.
+ 1220  rm Program.class
+ 1221  ls
+ 1222  javac -d classes Patient
+ 1223  javac -d classes Patient.java
+ 1224  ls classes/
+ 1225  javac -cp classes Program.java
+ 1226  ls
+ 1227  java -cp classes:. Program
+ 1228  exit
+ 1229  ls
+ 1230  cd Nilesh
+ 1231  ls
+ 1232  cd Java
+ 1233  ls
+ 1234  cd Fundamentals/Inheritance/
+ 1235  ls
+ 1236  cp -r HospitalApp/ /mnt/d/ACAug2026/CodingSamples/
+ 1237  exit
+ 1238  cd Course/Java/Fundamentals/Generic/TypeParameterTest/demo1/
+ 1239  javap -p -c classes/Program.class 
+ 1240  history -c & exit
+ 1241  pwd
+ 1242  cd TypeParameterTest/demo1/
+ 1243  code .
+ 1244  cd ..
+ 1245  mkdir demo2
+ 1246  cd demo2/
+ 1247  cp ../demo1/Interval.java 
+ 1248  cp ../demo1/Interval.java .
+ 1249  cp ../demo1/run .
+ 1250  code .
+ 1251  javac -d classes SimpleStack.java 
+ 1252  ls classes/
+ 1253  ./run 
+ 1254  rm -r .m2/repository/course/
+ 1255  exit
+ 1256  exit
+ 1257  clear
+ 1258  mkdir Concurrency
+ 1259  cd Concurrency/
+ 1260  mkdir ThreadTest
+ 1261  cd ThreadTest/
+ 1262  mkdir demo1
+ 1263  cd demo1/
+ 1264  code .
+ 1265  cp ../../../Inheritance/SubclassTest/demo1/run .
+ 1266  cat run
+ 1267  ./run 
+ 1268  ./run 3
+ 1269  ./run
+ 1270  ./run 3
+ 1271  ./run
+ 1272  ./run 6
+ 1273  ./run
+ 1274  ./run 6
+ 1275  ./run 8
+ 1276  clear
+ 1277  pwd
+ 1278  clear
+ 1279  cd Concurrency/ThreadTest/demo2/
+ 1280  ls
+ 1281  code .
+ 1282  cd ..
+ 1283  mkdir AsyncParallelTest
+ 1284  cd AsyncParallelTest/
+ 1285  mkdir demo
+ 1286  cp ../../ThreadTest/demo1/run  .
+ 1287  mv run  demo/
+ 1288  cd demo/
+ 1289  ls
+ 1290  code .
+ 1291  ./run 5
+ 1292  ./run 10
+ 1293  ./run 20
+ 1294  ./run 30
+ 1295  ./run 20
+ 1296  history > ~/Course/Commands/Java/Fundamentals/cmd28-09-26evening.txt 
+ 1297  vi ~/Course/Commands/Java/Fundamentals/cmd28-09-26evening.txt 
+ 1298  cp -r ~/Course/Commands/Java/Fundamentals/ /mnt/d/ACAug2026/CodingSamples/Commands/Java/
+ 1299  cp -r ~/Course/Java/ /mnt/d/ACAug2026/CodingSamples/
+ 1300  cd ../../../
+ 1301  ls
+ 1302  cd -
+ 1303  cd ../../../../../
+ 1304  ls
+ 1305  ls Fundamentals/
+ 1306  cd ..
+ 1307  ls
+ 1308  cd ..
+ 1309  pwd
+ 1310  vi .bashrc 
+ 1311  ls
+ 1312  cd Course/Java/Fundamentals/Concurrency/ThreadTest/AsyncParallelTest/demo/
+ 1313  ls
+ 1314  code .
+ 1315  la
+ 1316  cd ..
+ 1317  ls
+ 1318  cd ..
+ 1319  ls
+ 1320  code .
+ 1321  clear
+ 1322  ls
+ 1323  clear
+ 1324  ls
+ 1325  cd demo1
+ 1326  ls
+ 1327  code .
+ 1328  ls
+ 1329  cd ..
+ 1330  ls
+ 1331  cd demo2
+ 1332  code .
+ 1333  clear
+ 1334  ls
+ 1335  vi run
+ 1336  ./run
+ 1337  vi run
+ 1338  exit
+ 1339  ls
+ 1340  clear
+ 1341  cd Course
+ 1342  ls
+ 1343  cd Java
+ 1344  ls
+ 1345  cd Fundamentals/
+ 1346  ls
+ 1347  cd Concurrency/
+ 1348  ls
+ 1349  cd ThreadTest/
+ 1350  ls
+ 1351  clear
+ 1352  code .
+ 1353  exit
+ 1354  cd /mnt/d
+ 1355  ls
+ 1356  ll
+ 1357  ll BankingTest.cpp 
+ 1358  vi BankingTest.cpp 
+ 1359  ls
+ 1360  ll
+ 1361  ls Backup/
+ 1362  cd Backup/Course-Feb2026/DotNet/Fundamentals/Basics/
+ 1363  ls
+ 1364  cd ..
+ 1365  ls
+ 1366  cd /mnt/d
+ 1367  ls
+ 1368  cd OLDACFeb2026/
+ 1369  ls
+ 1370  cd DotNet/Fundamentals/Basics/
+ 1371  ls
+ 1372  zip -r missing.zip BuiltInTypesTest/ StructTypeTest/
+ 1373  rm -r BuiltInTypesTest/DemoApp/obj/
+ 1374  rm -r StructTypeTest/DemoApp1/bin/
+ 1375  rm -r StructTypeTest/DemoApp1/obj/
+ 1376  ls
+ 1377  rm missing.zip 
+ 1378  zip -r missing.zip BuiltInTypesTest/ StructTypeTest/
+ 1379  scp missing.zip  dacfaculty@iitdac.met.edu:TEMP/
+ 1380  scp missing.zip  daciit@iitdac.met.edu:TEMP/
+ 1381  exit
+ 1382  ls
+ 1383  cd Course
+ 1384  ls
+ 1385  cd Java
+ 1386  ls
+ 1387  cd Fundamentals/
+ 1388  ls
+ 1389  cd Concurrency/
+ 1390  ls
+ 1391  cd ThreadTest/
+ 1392  ls
+ 1393  cd AsyncParallelTest/
+ 1394  ls
+ 1395  code .
+ 1396  ls
+ 1397  cd ..
+ 1398  clear
+ 1399  javap java.lang.Object
+ 1400  java.lang.Iterable
+ 1401  javap java.lang.Iterable
+ 1402  javap java.util.Iterator
+ 1403  cd  ..
+ 1404  ls
+ 1405  cd ..
+ 1406  ls
+ 1407  cd Generic
+ 1408  ls
+ 1409  cd IterableTest/
+ 1410  ls
+ 1411  clear
+ 1412  code .
+ 1413  javap java.lang.Iterable
+ 1414  cd ..
+ 1415  ls
+ 1416  cd ..
+ 1417  ls 
+ 1418  cd Inheritance/
+ 1419  ls
+ 1420  cd
+ 1421  cd  Course/Java/
+ 1422  ls
+ 1423  cd Fundamentals/Generic/
+ 1424  ls
+ 1425  cd TypeParameterTest/
+ 1426  ls
+ 1427  cd demo1
+ 1428  ls
+ 1429  cd ..
+ 1430  code .
+ 1431  exit
+ 1432  dotnet --version
+ 1433  exit
+ 1434  dotnet --list-runtimes
+ 1435  exit
+ 1436  ls
+ 1437  cd Nilesh
+ 1438  ls
+ 1439  cd Course
+ 1440  ls
+ 1441  cd Foundations/
+ 1442  ls
+ 1443  cd Inheritance
+ 1444  ls
+ 1445  cd ..
+ 1446  ls
+ 1447  cd ..
+ 1448  ls
+ 1449  cd Java
+ 1450  ls
+ 1451  cd Fundamentals/
+ 1452  ls
+ 1453  cd ..
+ 1454  ls
+ 1455  cd Course
+ 1456  ls
+ 1457  cd Java
+ 1458  ls
+ 1459  cd Fundamentals/
+ 1460  ls
+ 1461  cd Generic
+ 1462  ls
+ 1463  cd TypeParameterTest/
+ 1464  ls
+ 1465  code .
+ 1466  cd ..
+ 1467  ls
+ 1468  cd IterableTest/
+ 1469  ls
+ 1470  code .
+ 1471  cd ..
+ 1472  ls
+ 1473  cd TypeParameterTest/
+ 1474  ls
+ 1475  code .
+ 1476  exit
+ 1477  ls
+ 1478  cd Course
+ 1479  ls
+ 1480  cd Java
+ 1481  ls
+ 1482  cd Fundamentals/
+ 1483  ls
+ 1484  cd Reflection/
+ 1485  ls
+ 1486  cd IntrospectionTest/
+ 1487  ls
+ 1488  code .
+ 1489  ls
+ 1490  cd Nilesh
+ 1491  ls
+ 1492  mkdir c++tojava
+ 1493  cd c++tojava
+ 1494  ls
+ 1495  code .
+ 1496  javac -d classes Boxes/*.java
+ 1497  ls
+ 1498  javac -d classes Boxes/*.java 
+ 1499  clear
+ 1500  javac Program.java 
+ 1501  ls
+ 1502  java Program
+ 1503  clear
+ 1504  rm Program.class
+ 1505  javac -d classes Boxes/*.java  Program.java
+ 1506  java Program
+ 1507  java -cp classes/* Program
+ 1508  java -cp classes Program
+ 1509  wget -O .editorconfig iitdac.met.edu/shared/dotnet/cs.editorconfig
+ 1510  cat .editorconfig 
+ 1511  exit
+ 1512  vi ~/.editorconfig 
+ 1513  exit
+ 1514  cd 
+ 1515  ls
+ 1516  cd Nilesh/c++tojava/
+ 1517  ls
+ 1518  cd ../dbptrtest/
+ 1519  ls
+ 1520  vi EMS.c 
+ 1521  vi doublepointertest.c 
+ 1522  exit
+ 1523  cd Course/Java/Fundamentals/Concurrency/
+ 1524  ls
+ 1525  mv ThreadTest/AsyncParallelTest/ .
+ 1526  ls
+ 1527  cd /mnt/d
+ 1528  ls
+ 1529  cd ACAug2026/CodingSamples/Java/Fundamentals/Concurrency/
+ 1530  ls
+ 1531  mv ThreadTest/AsyncParallelTest/ .
+ 1532  exit
+ 1533  ls
+ 1534  cd Nilesh
+ 1535  ls
+ 1536  cp -r /mnt/d/mivitest.cpp  .
+ 1537  ls
+ 1538  vi mivitest.cpp 
+ 1539  cp mivitest.cpp mivitest_1.cpp
+ 1540  vi mivitest_1.cpp
+ 1541  c++ mivitest.cpp 
+ 1542  clear
+ 1543  ./a.out
+ 1544  vi mivitest_1.cpp
+ 1545  c++ mivitest.cpp 
+ 1546  ./a.out
+ 1547  vi mivitest_1.cpp
+ 1548  c++ mivitest_1.cpp
+ 1549  vi mivitest_1.cpp
+ 1550  c++ mivitest_1.cpp
+ 1551  ./a.out
+ 1552  clear
+ 1553  vi mivitest_1.cpp
+ 1554  c++ mivitest_1.cpp
+ 1555  vi mivitest_1.cpp
+ 1556  clear
+ 1557  c++ mivitest_1.cpp 
+ 1558  ./a.out
+ 1559  vi mivitest_1.cpp
+ 1560  c++ mivitest_1.cpp 
+ 1561  vi mivitest_1.cpp
+ 1562  c++ mivitest_1.cpp 
+ 1563  clear
+ 1564  ./a.out
+ 1565  c++ mivitest_1.cpp 
+ 1566  vi mivitest_1.cpp
+ 1567  c++ mivitest_1.cpp 
+ 1568  ./a.out
+ 1569  clear
+ 1570  vi ExceptionTest.cpp
+ 1571  c++ ExceptionTest.cpp
+ 1572  vi ExceptionTest.cpp
+ 1573  c++ ExceptionTest.cpp
+ 1574  clear
+ 1575  c++ ExceptionTest.cpp
+ 1576  vi ExceptionTest.cpp
+ 1577  c++ ExceptionTest.cpp
+ 1578  clear
+ 1579  ./a.out
+ 1580  vi ExceptionTest.cpp
+ 1581  vi mivitest.cpp
+ 1582  vi mivitest_1.cpp
+ 1583  rm .dotnet/tools/dotnet-*
+ 1584  exit
+ 1585  ls
+ 1586  exit
+ 1587  ls
+ 1588  ssh dacfaculty@iitdac.met.edu
+ 1589  ssh daciit@iitdac.met.edu
+ 1590  ls
+ 1591  cp -r /mnt/d/Database .
+ 1592  ls
+ 1593  cd Database/
+ 1594  ls
+ 1595  cd JDBC
+ 1596  ls
+ 1597  cd SQLExecTest/
+ 1598  cd ..
+ 1599  code .
+ 1600  ls
+ 1601  cd SQLExecTest/
+ 1602  ls
+ 1603  cd demo
+ 1604  cd demo1
+ 1605  ls
+ 1606  ./run
+ 1607  ssh iitdac.met.edu
+ 1608  ssh daciit@iitdac.met.edu
+ 1609  clear
+ 1610  ssh daciit@iitdac.met.edu
+ 1611  dotnet --version
+ 1612  vi .bashrc
+ 1613  exit
+ 1614  cd Test
+ 1615  ls
+ 1616  dotnet new console -n HelloApp
+ 1617  cd HelloApp/
+ 1618  code .
+ 1619  dotnet --version
+ 1620  code .
+ 1621  cd ~/Course/
+ 1622  ls
+ 1623  cd Java/Fundamentals/Basics/UserDefTypeTest/demo1/
+ 1624  code .
+ 1625  exit
+ 1626  wget -O- iitdac.met.edu/shared/shared.tar.gz | tar x
+ 1627  ls shared/
+ 1628  ls /mnt/d/
+ 1629  mkdir /mnt/d/iitdac-met-edu
+ 1630  mv shared/ /mnt/d/iitdac-met-edu/
+ 1631  exit
+ 1632  ilasm
+ 1633  cd Test
+ 1634  ls
+ 1635  wget iitdac.met.edu/shared/dotnet/
+ 1636  bash iltools.sh 
+ 1637  ilasm
+ 1638  rm -r ~/.dotnet/tools/il*
+ 1639  ilasm
+ 1640  exit
+ 1641  ping iitdac.met.edu
+ 1642  ls /mnt/d/iitdac-met-edu/shared/dotnet/*.txt
+ 1643  exit
+ 1644  ping iitdac.met.edu
+ 1645  exit
+ 1646  exit
+ 1647  clear
+ 1648  ls
+ 1649  cd ..
+ 1650  clear
+ 1651  ls
+ 1652  clear
+ 1653  cd Fundamentals/
+ 1654  ls
+ 1655  cd ~/Course/DotNet/Fundamentals/Basics/
+ 1656  ls
+ 1657  mkdir PrimitiveTypeTest
+ 1658  cd PrimitiveTypeTest/
+ 1659  mkdir DemoApp
+ 1660  cd DemoApp/
+ 1661  ls
+ 1662  vi Program.cs
+ 1663  vi DemoApp.csproj
+ 1664  dotnet build
+ 1665  vi Program.cs
+ 1666  dotnet build
+ 1667  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1668  ./deploy/Release/net10.0/DemoApp 
+ 1669  ls deploy/Release/net10.0/
+ 1670  vi Program.cs
+ 1671  vi DemoApp.csproj
+ 1672  vi Program.cs
+ 1673  dotnet build
+ 1674  vi DemoApp.csproj
+ 1675  dotnet build
+ 1676  ls deploy/Release/net10.0/
+ 1677  vi DemoApp.csproj
+ 1678  code .
+ 1679  dotnet build
+ 1680  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1681  dotnet build
+ 1682  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1683  dotnet build
+ 1684  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1685  dotnet build
+ 1686  dotnet deploy/Release/net10.0/DemoApp.dll
+ 1687  vi Course/DotNet/Fundamentals/Inheritance/ClassTypeTest/DemoApp2/Program.cs 
+ 1688  ttt Course/DotNet/Fundamentals/Inheritance/ClassTypeTest/DemoApp2/Program.cs 
+ 1689  exit
+ 1690  cd Test/
+ 1691  cd ../Tem
+ 1692  cd .. 
+ 1693  cd Test
+ 1694  ls
+ 1695  curl -sSfL https://raw.githubusercontent.com/eugenioenko/ttt/main/install.sh | sh
+ 1696  ttt
+ 1697  rm ~/.local/bin/ttt 
+ 1698  exit
+ 1699  exit
+ 1700  ls
+ 1701  vi Course/Java/Fundamentals/Functional/StreamTest/demo/shopping/Shop.java 
+ 1702  exit
+ 1703  clear
+ 1704  ls
+ 1705  mkdir F
+ 1706  mv F/ Functional
+ 1707  cd Functional/
+ 1708  mkdir DelegateTest
+ 1709  cd DelegateTest/
+ 1710  dotnet new console -n DemoApp -o DemoApp1 --use-program-main
+ 1711  cd DemoApp1/
+ 1712  code .
+ 1713  rm -r ~/.nuget/packages/met.bank.financing/
+ 1714  exit
+ 1715  cat Course/DotNet/Fundamentals/Inheritance/InterfaceTest/DemoApp2/DemoApp.csproj 
+ 1716  cat Course/DotNet/Fundamentals/Inheritance/InterfaceTest/DemoApp1/DemoApp.csproj 
+ 1717  exit
+ 1718  sh testdeletecommands.sh 
+ 1719  vi testdeletecommands.sh 
+ 1720  sh testdeletecommands.sh 
+ 1721  vi testdeletecommands.sh 
+ 1722  sh testdeletecommands.sh 
+ 1723  exit
+ 1724  ls /mnt/
+ 1725  ls /mnt/wsl/resolv.conf 
+ 1726  exit
+ 1727  cd Test
+ 1728  ls
+ 1729  rm -r *
+ 1730  ls
+ 1731  cp ../Course/Foundations/Basics/dijkstra.o .
+ 1732  ld -shared dijkstra.o -o libdijkstra.so
+ 1733  vi dynlinktest.py
+ 1734  ttt dynlinktest.py
+ 1735  python3 dynlinktest.py 
+ 1736  exit
+ 1737  exit
+ 1738  nc localhost 4030
+ 1739  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-II.txt
+ 1740  vi ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-II.txt
+ 1741  cd Course/DotNet/Advanced/Communication/ServerTest/DemoApp1/
+ 1742  ls
+ 1743  dotnet run
+ 1744  netstat -pnlt
+ 1745  nc localhost 4030
+ 1746  nc 192.168.1.90 4030
+ 1747  nc 127.0.0.1 4030
+ 1748  nc 192.168.1.91 4030
+ 1749  nc 192.168.1.90 4031
+ 1750  nc localhost 4030
+ 1751  ./bin/Debug/net10.0/DemoApp 
+ 1752  vi catalog.txt 
+ 1753  ./bin/Debug/net10.0/DemoApp 
+ 1754  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-III.txt
+ 1755  cp -r ~/Course/Commands/DotNet/Advanced/ /mnt/d/DAC0826/Course/Commands/DotNet/
+ 1756  cp -r ~/Course/DotNet/Advanced/ /mnt/d/DAC0826/Course/DotNet/
+ 1757  exit
+ 1758  clear
+ 1759  cd ..
+ 1760  cd ../..
+ 1761  ls
+ 1762  mkdir ServerTest
+ 1763  cd ServerTest/
+ 1764  dotnet new console -n DemoApp -o DemoApp1
+ 1765  cd DemoApp1/
+ 1766  vi catalog.txt
+ 1767  code .
+ 1768  dotnet run
+ 1769  cd ../..
+ 1770  ls
+ 1771  mkdir Communication
+ 1772  mv ServerTest/ Communication/
+ 1773  cd Communication/ServerTest/DemoApp1/
+ 1774  dotnet run
+ 1775  code .
+ 1776  dotnet run
+ 1777  cp Program.cs Program.cs0
+ 1778  dotnet run
+ 1779  cd ../..
+ 1780  mkdir ClientTest
+ 1781  cd ClientTest/
+ 1782  dotnet new console -n DemoApp -o DemoApp1
+ 1783  cd DemoApp1/
+ 1784  code .
+ 1785  dotnet run chair localhost
+ 1786  dotnet run desk localhost
+ 1787  dotnet run board localhost
+ 1788  dotnet run desk localhost
+ 1789  dotnet run board localhost
+ 1790  dotnet run desk localhost
+ 1791  dotnet run board localhost
+ 1792  history > ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-I.txt
+ 1793  vi ~/Course/Commands/DotNet/Advanced/cmd07-12-26morning-I.txt
+ 1794  exit
+ 1795  ls .local/bin/
+ 1796  cd Test
+ 1797  wget -qP store iitdac.met.edu/shared/dotnet/wholesale.db
+ 1798  usql sqlite:./store/wholesale.db 
+ 1799  vi ~/.bashrc 
+ 1800  exec bash
+ 1801  usql sqlite:./store/wholesale.db 
+ 1802  exit
+ 1803  exit
+ 1804  nc localhost 4030
+ 1805  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26morning-III.txt
+ 1806  exit
+ 1807  nc localhost 4030
+ 1808  netstat -pnlt
+ 1809  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26morning-II.txt
+ 1810  exit
+ 1811  history > testallcmd.txt
+ 1812  vi testallcmd.txt 
+ 1813  cp testallcmd.txt /mnt/d/
+ 1814  exit
+ 1815  cd Course/DotNet/Advanced/Communication/ServerTest/DemoApp2
+ 1816  usql sqlite:./catalogs/secondary.db 
+ 1817  exit
+ 1818  wget -qO- iitdac.met.edu/shared/dotnet/catalogs.tar.gz | tar x
+ 1819  dotnet run
+ 1820  usql sqlite:./catalogs/secondary.db 
+ 1821  usql sqlite://./catalogs/secondary.db 
+ 1822  sqlite3 catalogs/secondary.db 
+ 1823  usql sql:./catalogs/secondary.db 
+ 1824  usql sq:./catalogs/secondary.db 
+ 1825  usql sqlite3://./catalogs/secondary.db 
+ 1826  dotnet add package Microsoft.Data.Sqlite
+ 1827  sqlite3 catalogs/secondary.db 
+ 1828  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26evening-I.txt
+ 1829  cp -r ~/Course/Commands/DotNet/Advanced/ /mnt/d/DAC0826/Course/Commands/DotNet/
+ 1830  cp -r ~/Course/DotNet/Advanced/ /mnt/d/DAC0826/Course/DotNet/
+ 1831  pwd
+ 1832  usql sqlite3://./catalogs/secondary.db 
+ 1833  exec bash4
+ 1834  exec bash
+ 1835  nc localhost 4030
+ 1836  pwd
+ 1837  history > ~/Course/Commands/DotNet/Advanced/cmd08-12-26evening-II.txt
+ 1838  exit
+ 1839  nc localhost 4030
+ 1840  exit
+ 1841  cd Course/DotNet/Advanced/Communication/ServerTest/DemoApp2/
+ 1842  dotnet run
+ 1843  code .
+ 1844  usql mssql://dac:metiit@iitdac.met.edu/appdb
+ 1845  exit
+ 1846  usql mssql://dac:metiit@iitdac.met.edu/appdb
+ 1847  clear
+ 1848  cd ..
+ 1849  cd ../..
+ 1850  ls
+ 1851  mkdir EFCore
+ 1852  cd EFCore/
+ 1853  mkdir ConventionsTest
+ 1854  cd ConventionsTest/
+ 1855  dotnet new console -n DemoApp
+ 1856  cd DemoApp/
+ 1857  ls
+ 1858  dotnet add package Microsoft.EntityFrameworkCore.Sqlite
+ 1859  dotnet add package Microsoft.EntityFrameworkCore.Sqlite -v 10.*
+ 1860  code .
+ 1861  mkdir data
+ 1862  ls data/
+ 1863  dotnet run
+ 1864  ls data/
+ 1865  sqlite3 data/site.db 
+ 1866  dotnet run
+ 1867  dotnet run Pratik
+ 1868  dotnet run Akash
+ 1869  dotnet run Nidhi
+ 1870  dotnet run Akash
+ 1871  dotnet run
+ 1872  sqlite3 data/site.db 
+ 1873  usql sqlite:./data/site.db 
+ 1874  dotnet run Nidhi
+ 1875  dotnet run
+ 1876  dotnet run Gauri
+ 1877  dotnet run Akash
+ 1878  dotnet run
+ 1879  cd ../
+ 1880  cd ..
+ 1881  mkdir ConfigurationTest
+ 1882  cd ConfigurationTest/
+ 1883  dotnet new console -n DemoApp -o DemoApp1
+ 1884  cd DemoApp1/
+ 1885  usql mssql://dac:metiit@iitdac.met.edu/appdb
+ 1886  wget iitdac.met.edu/shared/data/shopms.sql
+ 1887  code .
+ 1888  dotnet add package Microsoft.EntityFrameworkCore.SqlServer -v 10.0.16
+ 1889  history > ~/Course/Commands/DotNet/Advanced/cmd10-12-26morning.txt
+ 1890  cp -r ~/Course/Commands/DotNet/Advanced/ /mnt/d/DAC0826/Course/Commands/DotNet/
+ 1891  cp -r ~/Course/DotNet/Advanced/ /mnt/d/DAC0826/Course/DotNet/
+ 1892  usql mssql://dac:metiit@iitdac.met.edu/appdb
+ 1893  clear
+ 1894  cd AspNetCore/
+ 1895  ls
+ 1896  mv EndpoinTest/ EndpointTest
+ 1897  mkdir MiddlewareTest
+ 1898  cd MiddlewareTest/
+ 1899  cp -r ../EndpointTest/DemoApp1 DemoApp
+ 1900  cd DemoApp/
+ 1901  code .
+ 1902  dotnet run
+ 1903  history > ~/Course/Commands/DotNet/Advanced/cmd12-12-26morning.txt
+ 1904  vi ~/Course/Commands/DotNet/Advanced/cmd12-12-26morning.txt
+ 1905  cp -r ~/Course/Commands/DotNet/Advanced/ /mnt/d/DAC0826/Course/Commands/DotNet/
+ 1906  cp -r ~/Course/DotNet/Advanced/ /mnt/d/DAC0826/Course/DotNet/
+ 1907  ls
+ 1908  cd ..
+ 1909  ls
+ 1910  cd ..
+ 1911  ls
+ 1912  cd AspNetCore/
+ 1913  ls
+ 1914  clear
+ 1915  ls
+ 1916  code .
+ 1917  ld
+ 1918  cd Endpoints
+ 1919  ls
+ 1920  cd EndpointTest/
+ 1921  ls
+ 1922  cd DemoApp
+ 1923  cd DemoApp1
+ 1924  ls
+ 1925  clear
+ 1926  dotnet run
+ 1927  curl http://localhost:5000/api/clock/time
+ 1928  curl http://localhost:5000/api/feedbacks
+ 1929  curl http://localhost:5000/api/feedbacks/3
+ 1930  curl http://localhost:5000/api/feedbacks
+ 1931  ls
+ 1932  cd Course/Commands/DotNet/Advanced/
+ 1933  history >cmd13-12-26morningII.txt 
+ 1934  cd ..
+ 1935  cd Test
+ 1936  ls
+ 1937  ls DemoApp/
+ 1938  rm -r DemoApp
+ 1939  npm create vite@latest DemoApp --yes -- --template react-ts --no-interactive
+ 1940  npm install -g npm@12.2.3
+ 1941  sudo npm install -g npm@12.2.3
+ 1942  ls
+ 1943  rm -r DemoApp/
+ 1944  npm create vite@latest DemoApp --yes -- --template react-ts --no-interactive
+ 1945  cf DemoApp/
+ 1946  cd DemoApp/
+ 1947  npm install
+ 1948  npm run dev
+ 1949  cd ..
+ 1950  npm create vite@latest DemoApp --yes -- --template react-ts --no-interactive
+ 1951  rm -r DemoApp/
+ 1952  npm create vite@latest DemoApp --yes -- --template react-ts --no-interactive
+ 1953  vi newvite.sh
+ 1954  exit
+ 1955  clear
+ 1956  exit
+ 1957  cd Course/DotNet/
+ 1958  ls
+ 1959  ll
+ 1960  bash cleanup 
+ 1961  rm -r Advanced/Microservices/FrontendTest/DemoApp/node_modules/*
+ 1962  cd ..
+ 1963  zip -r DotNet.zip DotNet/
+ 1964  ls
+ 1965  jar tf DotNet.zip 
+ 1966  printf "org.eclipse.jdt.core.compiler.problem.unusedLocal=ignore\norg.eclipse.jdt.core.compiler.problem.unusedParameter=ignore\norg.eclipse.jdt.core.compiler.problem.unusedPrivateMember=ignore\n" > ~/.vscode-server/java-settings.prefs && python3 -c 'import json, os; p = os.path.expanduser("~/.vscode-server/data/Machine/settings.json"); d = json.load(open(p)) if os.path.exists(p) else {}; d["java.settings.url"] = os.path.expanduser("~/.vscode-server/java-settings.prefs"); json.dump(d, open(p, "w"), indent=4)'
+ 1967  exit
+ 1968  exit
+ 1969  nc localhost 4030
+ 1970  history > ~/Course/Commands/Java/Advanced/cmd17-12-26evening-II.txt
+ 1971  exit
+ 1972  cd Test/demo2
+ 1973  ls
+ 1974  ./run
+ 1975  bash run
+ 1976  exit
+ 1977  nc localhost 4030
+ 1978  nc localhost 4030
+ 1979  cd Course/Java/Advanced/Communication/ServerTest/demo1/
+ 1980  ./run 
+ 1981  nc localhost 4030
+ 1982  nc localhost 4030
+ 1983  history > ~/Course/Commands/Java/Advanced/cmd18-12-26evening-II.txt
+ 1984  exit
+ 1985  exit
+ 1986  node -v
+ 1987  exit
+ 1988  npm -v
+ 1989  exit
+ 1990  exit
+ 1991  exit
+ 1992  exit
+ 1993  exit
+ 1994  cd Course/Java/Advanced/Servlets/
+ 1995  ls
+ 1996  mkdir WebFilterTest
+ 1997  cd Web
+ 1998  cd WebFilterTest/
+ 1999  ../../newmvnproj jetty-webapp demo
+ 2000  cd demo/
+ 2001  ls
+ 2002  code .
+ 2003  ./run
+ 2004  cd ..
+ 2005  cd ../
+ 2006  cd ..
+ 2007  ls
+ 2008  mkdir JSP
+ 2009  cd JSP/
+ 2010  mkdir JavaBeanTest
+ 2011  cd JavaBeanTest/
+ 2012  ../../newmvnproj tomcat-webapp demo
+ 2013  cd demo/
+ 2014  ls
+ 2015  code .
+ 2016  ./run 
+ 2017  ls
+ 2018  cd ..
+ 2019  cd ~
+ 2020  ls
+ 2021  cd Course/
+ 2022  ls
+ 2023  cd Commands/
+ 2024  ls
+ 2025  cd Java/Advanced/
+ 2026  ls
+ 2027  history >cmd21-12-26morning.txt 
+ 2028  history >cmd22-12-26morning.txt 

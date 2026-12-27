@@ -1,0 +1,48 @@
+    1  cd ..
+    2  cd ,,
+    3  cd ..
+    4  mkdir Microservices
+    5  cd Microservices/
+    6  mkdir BackendTest
+    7  cd BackendTest/
+    8  ../../newmvnproj grpcproto-lib contract
+    9  ls contract/
+   10  ../../newmvnproj grpc-protolib contract
+   11  ls contract/
+   12  cd contract/
+   13  ls
+   14  vi pom.xml 
+   15  cp ~/Course/DotNet/Advanced/Microservices/BackendTest/ContractLib/order_manager.proto src/main/proto/
+   16  vi src/main/proto/order_manager.proto 
+   17  mvn install
+   18  vi src/main/proto/order_manager.proto 
+   19  cd ..
+   20  unzip /mnt/c/Users/efaculty1/Downloads/server.zip 
+   21  rm /mnt/c/Users/efaculty1/Downloads/server.zip 
+   22  cd server/
+   23  ls
+   24  vi pom.xml 
+   25  mvn test-compile
+   26  code .
+   27  mvn spring-boot:run
+   28  mvn package
+   29  cd ..
+   30  rm -r server
+   31  unzip /mnt/c/Users/efaculty1/Downloads/server.zip 
+   32  rm /mnt/c/Users/efaculty1/Downloads/server.zip 
+   33  cd server/
+   34  mvn spring-boot:run
+   35  vi pom.xml 
+   36  mvn spring-boot:run
+   37  vi src/main/resources/application.properties 
+   38  mvn spring-boot:run
+   39  code .
+   40  cd ../contract/
+   41  vi pom.xml 
+   42  mvn clean install
+   43  cd ../server/
+   44  mvn spring-boot:run
+   45  cat ../contract/src/main/proto/order_manager.proto 
+   46  start
+   47  mvn spring-boot:run
+   48  history > ~/Course/Commands/Java/Advanced/cmd23-12-26evening-I.txt

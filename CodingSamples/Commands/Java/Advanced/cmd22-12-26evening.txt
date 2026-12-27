@@ -1,0 +1,16 @@
+    1  pwd
+    2  cd Course/Java/Advanced
+    3  pwd
+    4  ./ru
+    5  cd JSP/JavaBeanTest/demo/
+    6  ./run 
+    7  cd ../..
+    8  ls
+    9  mkdir TagExtensionTest
+   10  cd TagExtensionTest/
+   11  ../../newmvnproj tomcat-webapp demo1
+   12  cd demo1/
+   13  ls
+   14  code .
+   15  ./run 
+   16  history > ~/Course/Commands/Java/Advanced/cmd22-12-26evening.txt
